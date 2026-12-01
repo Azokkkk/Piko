@@ -4,7 +4,7 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/). Versions : [S
 
 ## [Non publié]
 
-## [1.0.0] - à fixer
+## [1.0.0] - 2026-12-01
 
 Première version publique de Piko (Minecraft 1.21.1, NeoForge 21.1.265+). API publique `fr.piko.api` en 0.21.0.
 
@@ -22,6 +22,6 @@ Première version publique de Piko (Minecraft 1.21.1, NeoForge 21.1.265+). API p
 
 ## PikoFarm
 
-### [0.5.3] - à fixer
+### [0.5.3] - 2026-12-01
 
 Première version publique de l'addon PikoFarm (demande Piko 1.0.0 ou plus récent) : laboratoire, industrie, recherches, technologie Piko, compatibilité Mystical Agriculture et Productive Bees.
