@@ -1,12 +1,23 @@
 name: Release
 
-# Une etiquette publie une version GitHub, avec ses jars et ses notes tirees de CHANGELOG.md :
+# Une etiquette publie une version, avec ses jars et ses notes tirees de CHANGELOG.md :
 #   piko-v1.2.3      -> Piko 1.2.3 (le mod et le jar de son API), doit valoir mod_version de gradle.properties
 #   pikofarm-v1.2.3  -> PikoFarm 1.2.3, doit valoir mod_version de addons/pikofarm/gradle.properties
 # Exemple : git tag piko-v1.0.0 && git push origin piko-v1.0.0
+#
+# La version part sur GitHub, puis sur Modrinth et CurseForge si le projet y est connu :
+#   variables du depot  MODRINTH_PIKO_ID, MODRINTH_PIKOFARM_ID, CURSEFORGE_PIKO_ID, CURSEFORGE_PIKOFARM_ID
+#   secrets du depot    MODRINTH_TOKEN, CURSEFORGE_TOKEN
+# Sans eux, l'etape de la plateforme est sautee. Lancee a la main avec une etiquette deja publiee, la version GitHub existante
+# est gardee et seules les plateformes recoivent le jar.
 on:
   push:
     tags: ['piko-v*', 'pikofarm-v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Etiquette a publier (piko-vX.Y.Z ou pikofarm-vX.Y.Z)'
+        required: true
 
 permissions:
   contents: write
@@ -14,8 +25,12 @@ permissions:
 jobs:
   release:
     runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.tag || github.ref }}
       - uses: actions/setup-java@v4
         with:
           java-version: '21'
@@ -25,23 +40,23 @@ jobs:
       - name: Lire l'etiquette
         id: tag
         run: |
-          tag="$GITHUB_REF_NAME"
-          case "$tag" in
+          case "$TAG" in
             pikofarm-v*) mod=pikofarm; name=PikoFarm; props=addons/pikofarm/gradle.properties; libs=addons/pikofarm/build/libs ;;
             piko-v*)     mod=piko;     name=Piko;     props=gradle.properties;                  libs=build/libs ;;
-            *) echo "::error::etiquette inconnue : $tag"; exit 1 ;;
+            *) echo "::error::etiquette inconnue : $TAG"; exit 1 ;;
           esac
-          version="${tag#"$mod"-v}"
+          version="${TAG#"$mod"-v}"
           declared=$(grep -E '^mod_version=' "$props" | cut -d= -f2 | tr -d '[:space:]')
           if [ "$version" != "$declared" ]; then
-            echo "::error::l'etiquette $tag annonce $version, mais $props declare mod_version=$declared"
+            echo "::error::l'etiquette $TAG annonce $version, mais $props declare mod_version=$declared"
             exit 1
           fi
           {
             echo "mod=$mod"
             echo "name=$name"
             echo "version=$version"
-            echo "libs=$libs"
+            echo "jar=$libs/$mod-$version.jar"
+            echo "api_jar=$libs/$mod-$version-api.jar"
           } >> "$GITHUB_OUTPUT"
 
       - name: Compiler et lancer les tests JUnit
@@ -69,20 +84,77 @@ jobs:
           fi
           cat notes.md
 
-      - name: Publier la version GitHub
+      - name: Version GitHub
         env:
           GH_TOKEN: ${{ github.token }}
-          MOD: ${{ steps.tag.outputs.mod }}
           NAME: ${{ steps.tag.outputs.name }}
           VERSION: ${{ steps.tag.outputs.version }}
-          LIBS: ${{ steps.tag.outputs.libs }}
+          JAR: ${{ steps.tag.outputs.jar }}
+          API_JAR: ${{ steps.tag.outputs.api_jar }}
         run: |
-          shopt -s nullglob
-          jars=("$LIBS/$MOD-$VERSION.jar" "$LIBS/$MOD-$VERSION-api.jar")
-          files=()
-          for jar in "${jars[@]}"; do [ -f "$jar" ] && files+=("$jar"); done
-          if [ ! -f "$LIBS/$MOD-$VERSION.jar" ]; then
-            echo "::error::jar introuvable : $LIBS/$MOD-$VERSION.jar"; ls -la "$LIBS"; exit 1
+          if [ ! -f "$JAR" ]; then
+            echo "::error::jar introuvable : $JAR"; ls -la "$(dirname "$JAR")"; exit 1
           fi
-          gh release create "$GITHUB_REF_NAME" --verify-tag \
-            --title "$NAME $VERSION" --notes-file notes.md "${files[@]}"
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            echo "La version GitHub $TAG existe deja : gardee telle quelle."
+            exit 0
+          fi
+          files=("$JAR")
+          [ -f "$API_JAR" ] && files+=("$API_JAR")
+          gh release create "$TAG" --verify-tag --title "$NAME $VERSION" --notes-file notes.md "${files[@]}"
+
+      - name: Dependances pour les plateformes
+        id: deps
+        env:
+          MOD: ${{ steps.tag.outputs.mod }}
+        run: |
+          # nom(type){modrinth:id}{curseforge:slug} ; Productive Bees n'existe que sur CurseForge
+          if [ "$MOD" = piko ]; then
+            deps='create(optional){modrinth:LNytGWDc}{curseforge:create}
+          mekanism(optional){modrinth:Ce6I4WUE}{curseforge:mekanism}
+          mysticalagriculture(optional){modrinth:C95ReXie}{curseforge:mystical-agriculture}
+          curios(optional){modrinth:vvuO3ImH}{curseforge:curios}
+          jei(optional){modrinth:u6dRKJwZ}{curseforge:jei}'
+          else
+            deps="piko(required){modrinth:${{ vars.MODRINTH_PIKO_ID || 'piko' }}}{curseforge:${{ vars.CURSEFORGE_PIKO_SLUG || 'piko' }}}
+          jei(optional){modrinth:u6dRKJwZ}{curseforge:jei}
+          mysticalagriculture(optional){modrinth:C95ReXie}{curseforge:mystical-agriculture}
+          productivebees(optional){curseforge:productive-bees}"
+          fi
+          {
+            echo "list<<FIN"
+            echo "$deps"
+            echo "FIN"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Modrinth
+        if: (steps.tag.outputs.mod == 'piko' && vars.MODRINTH_PIKO_ID != '') || (steps.tag.outputs.mod == 'pikofarm' && vars.MODRINTH_PIKOFARM_ID != '')
+        uses: Kir-Antipov/mc-publish@v3.3
+        with:
+          modrinth-id: ${{ steps.tag.outputs.mod == 'piko' && vars.MODRINTH_PIKO_ID || vars.MODRINTH_PIKOFARM_ID }}
+          modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
+          files: ${{ steps.tag.outputs.jar }}
+          name: ${{ steps.tag.outputs.name }} ${{ steps.tag.outputs.version }}
+          version: ${{ steps.tag.outputs.version }}
+          version-type: release
+          changelog-file: notes.md
+          loaders: neoforge
+          game-versions: '1.21.1'
+          java: 21
+          dependencies: ${{ steps.deps.outputs.list }}
+
+      - name: CurseForge
+        if: (steps.tag.outputs.mod == 'piko' && vars.CURSEFORGE_PIKO_ID != '') || (steps.tag.outputs.mod == 'pikofarm' && vars.CURSEFORGE_PIKOFARM_ID != '')
+        uses: Kir-Antipov/mc-publish@v3.3
+        with:
+          curseforge-id: ${{ steps.tag.outputs.mod == 'piko' && vars.CURSEFORGE_PIKO_ID || vars.CURSEFORGE_PIKOFARM_ID }}
+          curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
+          files: ${{ steps.tag.outputs.jar }}
+          name: ${{ steps.tag.outputs.name }} ${{ steps.tag.outputs.version }}
+          version: ${{ steps.tag.outputs.version }}
+          version-type: release
+          changelog-file: notes.md
+          loaders: neoforge
+          game-versions: '1.21.1'
+          java: 21
+          dependencies: ${{ steps.deps.outputs.list }}

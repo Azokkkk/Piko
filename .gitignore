@@ -51,3 +51,6 @@ scripts/
 .superpowers/
 .impeccable/
 graphify-out/
+
+# images de galerie converties pour CurseForge (docs/publication)
+docs/publication/galerie/
