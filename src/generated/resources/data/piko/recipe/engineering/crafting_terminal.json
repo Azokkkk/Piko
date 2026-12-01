@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "C": {
+      "item": "piko:engineering_table"
+    },
+    "D": {
+      "item": "piko:data_cable"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "T": {
+      "item": "piko:terminal"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "ATA",
+    "PDP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:crafting_terminal"
+  }
+}

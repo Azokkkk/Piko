@@ -1,0 +1,27 @@
+{
+  "parent": "piko:autocraft_pattern",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.autocraft_launch.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:terminal"
+    },
+    "title": {
+      "translate": "advancements.piko.autocraft_launch.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

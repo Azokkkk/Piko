@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "piko:advanced_circuit"
+    },
+    "E": {
+      "tag": "c:gems/emerald"
+    },
+    "L": {
+      "tag": "c:gems/lapis"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "LEL",
+    "ECE",
+    "PLP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:experience_disk_100k"
+  }
+}

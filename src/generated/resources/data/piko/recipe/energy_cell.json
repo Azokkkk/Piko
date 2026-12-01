@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "K": {
+      "item": "piko:copper_coil"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "piko:steel_ingot"
+    }
+  },
+  "pattern": [
+    "SRS",
+    "RKR",
+    "SRS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:energy_cell"
+  }
+}

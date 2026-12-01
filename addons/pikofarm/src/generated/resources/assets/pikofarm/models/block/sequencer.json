@@ -1,0 +1,6 @@
+{
+  "parent": "pikofarm:block/m3d/sequencer",
+  "textures": {
+    "front": "pikofarm:block/sequencer_front"
+  }
+}

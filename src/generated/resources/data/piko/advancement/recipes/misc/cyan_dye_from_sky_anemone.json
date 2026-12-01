@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sky_anemone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:sky_anemone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:cyan_dye_from_sky_anemone"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sky_anemone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:cyan_dye_from_sky_anemone"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay",
+        "x": 180
+      },
+      "when": {
+        "facing": "down",
+        "linked": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay_off",
+        "x": 180
+      },
+      "when": {
+        "facing": "down",
+        "linked": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay"
+      },
+      "when": {
+        "facing": "up",
+        "linked": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay_off"
+      },
+      "when": {
+        "facing": "up",
+        "linked": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay_side",
+        "x": 90
+      },
+      "when": {
+        "facing": "north",
+        "linked": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay_side_off",
+        "x": 90
+      },
+      "when": {
+        "facing": "north",
+        "linked": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay_side",
+        "x": 90,
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "linked": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay_side_off",
+        "x": 90,
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "linked": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay_side",
+        "x": 90,
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "linked": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay_side_off",
+        "x": 90,
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "linked": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay_side",
+        "x": 90,
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "linked": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/module_bay_side_off",
+        "x": 90,
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "linked": "false"
+      }
+    }
+  ]
+}

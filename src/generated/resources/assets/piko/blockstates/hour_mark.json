@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "piko:block/hour_mark"
+    },
+    "lit=true": {
+      "model": "piko:block/hour_mark_lit"
+    }
+  }
+}

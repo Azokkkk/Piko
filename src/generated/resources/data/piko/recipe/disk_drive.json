@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "H": {
+      "tag": "c:chests"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PAP",
+    "HMH",
+    "PAP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:disk_drive"
+  }
+}

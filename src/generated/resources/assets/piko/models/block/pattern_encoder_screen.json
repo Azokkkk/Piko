@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/pattern_encoder_screen",
+  "textures": {
+    "front": "piko:block/pattern_encoder_front_on"
+  }
+}

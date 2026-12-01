@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/steam_turbine_screen",
+  "textures": {
+    "front": "piko:block/steam_turbine_front_on"
+  }
+}

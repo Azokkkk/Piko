@@ -1,0 +1,352 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "piko:block/basic_battery",
+        "x": 90
+      },
+      "when": {
+        "facing": "down"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_1",
+        "x": 90
+      },
+      "when": {
+        "charge": "1",
+        "facing": "down"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_2",
+        "x": 90
+      },
+      "when": {
+        "charge": "2",
+        "facing": "down"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_3",
+        "x": 90
+      },
+      "when": {
+        "charge": "3",
+        "facing": "down"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_4",
+        "x": 90
+      },
+      "when": {
+        "charge": "4",
+        "facing": "down"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_5",
+        "x": 90
+      },
+      "when": {
+        "charge": "5",
+        "facing": "down"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery",
+        "x": 270
+      },
+      "when": {
+        "facing": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_1",
+        "x": 270
+      },
+      "when": {
+        "charge": "1",
+        "facing": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_2",
+        "x": 270
+      },
+      "when": {
+        "charge": "2",
+        "facing": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_3",
+        "x": 270
+      },
+      "when": {
+        "charge": "3",
+        "facing": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_4",
+        "x": 270
+      },
+      "when": {
+        "charge": "4",
+        "facing": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_5",
+        "x": 270
+      },
+      "when": {
+        "charge": "5",
+        "facing": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery"
+      },
+      "when": {
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_1"
+      },
+      "when": {
+        "charge": "1",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_2"
+      },
+      "when": {
+        "charge": "2",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_3"
+      },
+      "when": {
+        "charge": "3",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_4"
+      },
+      "when": {
+        "charge": "4",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_5"
+      },
+      "when": {
+        "charge": "5",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery",
+        "y": 180
+      },
+      "when": {
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_1",
+        "y": 180
+      },
+      "when": {
+        "charge": "1",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_2",
+        "y": 180
+      },
+      "when": {
+        "charge": "2",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_3",
+        "y": 180
+      },
+      "when": {
+        "charge": "3",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_4",
+        "y": 180
+      },
+      "when": {
+        "charge": "4",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_5",
+        "y": 180
+      },
+      "when": {
+        "charge": "5",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery",
+        "y": 270
+      },
+      "when": {
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_1",
+        "y": 270
+      },
+      "when": {
+        "charge": "1",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_2",
+        "y": 270
+      },
+      "when": {
+        "charge": "2",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_3",
+        "y": 270
+      },
+      "when": {
+        "charge": "3",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_4",
+        "y": 270
+      },
+      "when": {
+        "charge": "4",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_5",
+        "y": 270
+      },
+      "when": {
+        "charge": "5",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery",
+        "y": 90
+      },
+      "when": {
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_1",
+        "y": 90
+      },
+      "when": {
+        "charge": "1",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_2",
+        "y": 90
+      },
+      "when": {
+        "charge": "2",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_3",
+        "y": 90
+      },
+      "when": {
+        "charge": "3",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_4",
+        "y": 90
+      },
+      "when": {
+        "charge": "4",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/basic_battery_gauge_5",
+        "y": 90
+      },
+      "when": {
+        "charge": "5",
+        "facing": "east"
+      }
+    }
+  ]
+}

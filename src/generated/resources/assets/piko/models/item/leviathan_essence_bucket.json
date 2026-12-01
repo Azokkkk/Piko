@@ -1,0 +1,5 @@
+{
+  "parent": "neoforge:item/bucket",
+  "fluid": "piko:leviathan_essence",
+  "loader": "neoforge:fluid_container"
+}

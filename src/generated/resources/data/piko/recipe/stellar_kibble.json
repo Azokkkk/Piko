@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/raw_fish"
+    },
+    {
+      "item": "piko:stellarite_dust"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "piko:stellar_kibble"
+  }
+}

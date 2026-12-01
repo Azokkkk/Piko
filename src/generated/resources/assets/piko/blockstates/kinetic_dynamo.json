@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "piko:block/kinetic_dynamo",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "piko:block/kinetic_dynamo",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "piko:block/kinetic_dynamo"
+    },
+    "facing=south": {
+      "model": "piko:block/kinetic_dynamo",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "piko:block/kinetic_dynamo",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "piko:block/kinetic_dynamo",
+      "y": 270
+    }
+  }
+}

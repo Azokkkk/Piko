@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "piko:block/moonwillow_log_top",
+    "side": "piko:block/moonwillow_log"
+  }
+}

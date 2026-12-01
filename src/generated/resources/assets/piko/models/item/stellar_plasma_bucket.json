@@ -1,0 +1,5 @@
+{
+  "parent": "neoforge:item/bucket",
+  "fluid": "piko:stellar_plasma",
+  "loader": "neoforge:fluid_container"
+}

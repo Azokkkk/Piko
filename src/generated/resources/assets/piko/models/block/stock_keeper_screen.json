@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/stock_keeper_screen",
+  "textures": {
+    "front": "piko:block/stock_keeper_front_on"
+  }
+}

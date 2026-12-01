@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:blank_module"
+    },
+    {
+      "item": "piko:solar_panel"
+    },
+    {
+      "item": "piko:advanced_circuit"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:solar_charge_module"
+  }
+}

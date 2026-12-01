@@ -1,0 +1,16 @@
+{
+  "inputs": [
+    {
+      "item": "minecraft:coal"
+    },
+    {
+      "tag": "c:ores/coal"
+    }
+  ],
+  "matter": 1,
+  "product": {
+    "item": "minecraft:coal"
+  },
+  "rank": 1,
+  "stability": 100
+}

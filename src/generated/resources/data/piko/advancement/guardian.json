@@ -1,0 +1,38 @@
+{
+  "parent": "piko:celestium",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "piko:stellar_guardian"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.guardian.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "piko:guardian_trophy"
+    },
+    "title": {
+      "translate": "advancements.piko.guardian.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

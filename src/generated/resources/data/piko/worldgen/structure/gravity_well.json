@@ -1,0 +1,17 @@
+{
+  "type": "piko:gravity_well",
+  "biomes": [
+    "piko:stellar_meadows",
+    "piko:crystal_fields",
+    "piko:aurora_grove",
+    "piko:lunar_gardens",
+    "piko:nebula_woods",
+    "piko:sunfruit_orchards",
+    "piko:sky_reefs",
+    "piko:void_thicket",
+    "piko:starfrost_wastes",
+    "piko:ashen_heath"
+  ],
+  "spawn_overrides": {},
+  "step": "surface_structures"
+}

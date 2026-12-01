@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_stellar_core": {
+      "conditions": {
+        "items": [
+          {
+            "items": "pikofarm:stellar_machine_core"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "pikofarm:piko_fabricator"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_stellar_core"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "pikofarm:piko_fabricator"
+    ]
+  }
+}

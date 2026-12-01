@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "piko:stellar_core"
+    },
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "S": {
+      "tag": "c:ingots/stellarite"
+    }
+  },
+  "pattern": [
+    "P P",
+    "SCS",
+    "PEP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:nova_chestplate"
+  }
+}

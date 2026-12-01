@@ -1,0 +1,13 @@
+{
+  "inputs": [
+    {
+      "tag": "c:obsidians"
+    }
+  ],
+  "matter": 4,
+  "product": {
+    "tag": "c:obsidians"
+  },
+  "rank": 2,
+  "stability": 75
+}

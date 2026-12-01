@@ -1,0 +1,22 @@
+{
+  "type": "pikofarm:catalyst_generating",
+  "ingredients": [
+    {
+      "item": "pikofarm:quantum_catalyst",
+      "count": 1
+    },
+    {
+      "item": "pikofarm:raw_matter",
+      "count": 1
+    },
+    {
+      "item": "minecraft:ender_eye",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pikofarm:quantum_catalyst",
+    "count": 1
+  },
+  "time": 200
+}

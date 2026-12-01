@@ -1,0 +1,10 @@
+{
+  "parent": "piko:block/template/m3d/hydrogen_generator_top",
+  "textures": {
+    "bottom": "piko:block/machine_bottom",
+    "frame": "piko:block/machine_frame",
+    "front": "piko:block/hydrogen_generator_front",
+    "side": "piko:block/machine_side",
+    "top": "piko:block/machine_top"
+  }
+}

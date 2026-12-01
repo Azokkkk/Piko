@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "D": {
+      "tag": "c:gems/diamond"
+    },
+    "E": {
+      "item": "piko:energy_cell"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PAP",
+    "DMD",
+    "PEP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:storage_controller"
+  }
+}

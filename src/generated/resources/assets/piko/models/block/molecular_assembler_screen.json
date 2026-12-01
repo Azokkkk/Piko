@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/molecular_assembler_screen",
+  "textures": {
+    "front": "piko:block/molecular_assembler_front_on"
+  }
+}

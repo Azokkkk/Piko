@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_starwood_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:starwood_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:starwood_stairs"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_starwood_planks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:starwood_stairs"
+    ]
+  }
+}

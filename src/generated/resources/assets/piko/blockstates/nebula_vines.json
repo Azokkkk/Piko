@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "piko:block/nebula_vines"
+    },
+    "tip=true": {
+      "model": "piko:block/nebula_vines_tip"
+    }
+  }
+}

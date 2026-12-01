@@ -1,0 +1,12 @@
+{
+  "values": [
+    "pikofarm:disintegrator",
+    "pikofarm:spectrometer",
+    "pikofarm:synthesizer",
+    "pikofarm:catalyst_generator",
+    "pikofarm:recycler",
+    "pikofarm:sequencer",
+    "pikofarm:fusion_chamber",
+    "pikofarm:piko_fabricator"
+  ]
+}

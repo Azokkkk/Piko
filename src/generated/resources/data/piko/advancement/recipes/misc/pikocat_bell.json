@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nebula_dust": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:nebula_dust"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:pikocat_bell"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_nebula_dust"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:pikocat_bell"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "piko:alloying",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "minecraft:andesite"
+    },
+    {
+      "count": 1,
+      "tag": "c:nuggets/zinc"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:andesite_alloy"
+  }
+}

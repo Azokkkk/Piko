@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_frost_shard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:frost_shard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:stellar_sorbet"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_frost_shard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:stellar_sorbet"
+    ]
+  }
+}

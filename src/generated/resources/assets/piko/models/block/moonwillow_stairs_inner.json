@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "piko:block/moonwillow_planks",
+    "side": "piko:block/moonwillow_planks",
+    "top": "piko:block/moonwillow_planks"
+  }
+}

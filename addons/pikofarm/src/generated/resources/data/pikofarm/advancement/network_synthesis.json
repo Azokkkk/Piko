@@ -1,0 +1,27 @@
+{
+  "parent": "pikofarm:first_synthesis",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.network_synthesis.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:dna_disk_256"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.network_synthesis.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

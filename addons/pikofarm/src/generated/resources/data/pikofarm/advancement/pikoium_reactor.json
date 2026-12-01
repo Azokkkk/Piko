@@ -1,0 +1,27 @@
+{
+  "parent": "pikofarm:first_pikoium",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.pikoium_reactor.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:pikoium_cell"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.pikoium_reactor.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,17 @@
+{
+  "type": "piko:transmuting",
+  "ingredients": [
+    {
+      "count": 4,
+      "tag": "c:dusts/stellarite"
+    },
+    {
+      "count": 1,
+      "tag": "c:gems/nebula"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:orichalcum_dust"
+  }
+}

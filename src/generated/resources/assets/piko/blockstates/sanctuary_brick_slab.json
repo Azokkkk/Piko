@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "piko:block/sanctuary_brick_slab"
+    },
+    "type=double": {
+      "model": "piko:block/sanctuary_bricks"
+    },
+    "type=top": {
+      "model": "piko:block/sanctuary_brick_slab_top"
+    }
+  }
+}

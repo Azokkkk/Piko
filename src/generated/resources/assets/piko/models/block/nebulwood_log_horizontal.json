@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "piko:block/nebulwood_log_top",
+    "side": "piko:block/nebulwood_log"
+  }
+}

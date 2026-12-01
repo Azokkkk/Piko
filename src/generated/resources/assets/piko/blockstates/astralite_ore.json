@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "piko:block/astralite_ore"
+    }
+  }
+}

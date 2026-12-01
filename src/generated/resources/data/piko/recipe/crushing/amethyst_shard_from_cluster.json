@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 2,
+      "item": "minecraft:amethyst_cluster"
+    }
+  ],
+  "result": {
+    "count": 15,
+    "id": "minecraft:amethyst_shard"
+  }
+}

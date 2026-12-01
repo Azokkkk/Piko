@@ -1,0 +1,14 @@
+{
+  "type": "piko:casting",
+  "fluid": {
+    "amount": 500,
+    "id": "piko_test:test_metal"
+  },
+  "mold": {
+    "item": "piko:block_mold"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:emerald_block"
+  }
+}

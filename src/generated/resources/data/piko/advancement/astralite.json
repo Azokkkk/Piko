@@ -1,0 +1,34 @@
+{
+  "parent": "piko:orichalcum",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:astralite_shard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.astralite.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:astralite_shard"
+    },
+    "title": {
+      "translate": "advancements.piko.astralite.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

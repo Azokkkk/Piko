@@ -1,0 +1,34 @@
+{
+  "parent": "piko:nova",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:thruster_module"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.thruster.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:thruster_module"
+    },
+    "title": {
+      "translate": "advancements.piko.thruster.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

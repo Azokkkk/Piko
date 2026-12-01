@@ -1,0 +1,45 @@
+{
+  "parent": "piko:machines",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:storage_controller"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:terminal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.storage.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:terminal"
+    },
+    "title": {
+      "translate": "advancements.piko.storage.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0",
+      "item_1"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,47 @@
+{
+  "parent": "piko:item/tool3d/excavator_stellarite",
+  "overrides": [
+    {
+      "model": "piko:item/excavator_stellar_steel",
+      "predicate": {
+        "piko:tier": 0.1
+      }
+    },
+    {
+      "model": "piko:item/excavator_nebulite",
+      "predicate": {
+        "piko:tier": 0.2
+      }
+    },
+    {
+      "model": "piko:item/excavator_orichalcum",
+      "predicate": {
+        "piko:tier": 0.3
+      }
+    },
+    {
+      "model": "piko:item/excavator_astralium",
+      "predicate": {
+        "piko:tier": 0.4
+      }
+    },
+    {
+      "model": "piko:item/excavator_ardent_celestium",
+      "predicate": {
+        "piko:tier": 0.5
+      }
+    },
+    {
+      "model": "piko:item/excavator_aurorium",
+      "predicate": {
+        "piko:tier": 0.6
+      }
+    },
+    {
+      "model": "piko:item/excavator_abyssium",
+      "predicate": {
+        "piko:tier": 0.7
+      }
+    }
+  ]
+}

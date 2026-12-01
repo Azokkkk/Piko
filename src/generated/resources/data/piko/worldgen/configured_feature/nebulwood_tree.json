@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:tree",
+  "config": {
+    "decorators": [
+      {
+        "type": "piko:hanging",
+        "body": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "piko:nebula_vines",
+            "Properties": {
+              "tip": "false"
+            }
+          }
+        },
+        "max_length": 4,
+        "probability": 0.25,
+        "tip": {
+          "type": "minecraft:simple_state_provider",
+          "state": {
+            "Name": "piko:nebula_vines",
+            "Properties": {
+              "tip": "true"
+            }
+          }
+        },
+        "trunk_clearance": 1
+      }
+    ],
+    "dirt_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "piko:nebula_grass"
+      }
+    },
+    "foliage_placer": {
+      "type": "minecraft:jungle_foliage_placer",
+      "height": 3,
+      "offset": 0,
+      "radius": 2
+    },
+    "foliage_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "piko:nebulwood_leaves",
+        "Properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      }
+    },
+    "force_dirt": false,
+    "ignore_vines": true,
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 1,
+      "lower_size": 1,
+      "upper_size": 2
+    },
+    "trunk_placer": {
+      "type": "minecraft:mega_jungle_trunk_placer",
+      "base_height": 14,
+      "height_rand_a": 4,
+      "height_rand_b": 6
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "piko:nebulwood_log",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "catalyst": "pikofarm:stellar_catalyst",
+  "inputs": [],
+  "matter": 10,
+  "product": {
+    "item": "pikofarm:quantum_alloy_ingot"
+  },
+  "rank": 4,
+  "stability": 35
+}

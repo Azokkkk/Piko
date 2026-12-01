@@ -1,0 +1,6 @@
+{
+  "parent": "pikofarm:block/m3d/research_computer",
+  "textures": {
+    "front": "pikofarm:block/research_computer_front_on"
+  }
+}

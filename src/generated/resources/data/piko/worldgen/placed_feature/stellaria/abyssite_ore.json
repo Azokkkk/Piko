@@ -1,0 +1,8 @@
+{
+  "feature": "piko:abyssite_ore",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

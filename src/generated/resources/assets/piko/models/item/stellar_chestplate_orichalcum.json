@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "piko:item/armor/stellar_chestplate_orichalcum"
+  }
+}

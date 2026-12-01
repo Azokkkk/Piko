@@ -1,0 +1,13 @@
+{
+  "alloy": true,
+  "inputs": [
+    {
+      "tag": "c:ingots/electrum"
+    }
+  ],
+  "product": {
+    "tag": "c:ingots/electrum"
+  },
+  "rank": 1,
+  "stability": 90
+}

@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "covered=false,facing=east,lit=false,powered=false": {
+      "model": "piko:block/infusion_altar",
+      "y": 90
+    },
+    "covered=false,facing=east,lit=false,powered=true": {
+      "model": "piko:block/infusion_altar",
+      "y": 90
+    },
+    "covered=false,facing=east,lit=true,powered=false": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 90
+    },
+    "covered=false,facing=east,lit=true,powered=true": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 90
+    },
+    "covered=false,facing=north,lit=false,powered=false": {
+      "model": "piko:block/infusion_altar"
+    },
+    "covered=false,facing=north,lit=false,powered=true": {
+      "model": "piko:block/infusion_altar"
+    },
+    "covered=false,facing=north,lit=true,powered=false": {
+      "model": "piko:block/infusion_altar_on"
+    },
+    "covered=false,facing=north,lit=true,powered=true": {
+      "model": "piko:block/infusion_altar_on"
+    },
+    "covered=false,facing=south,lit=false,powered=false": {
+      "model": "piko:block/infusion_altar",
+      "y": 180
+    },
+    "covered=false,facing=south,lit=false,powered=true": {
+      "model": "piko:block/infusion_altar",
+      "y": 180
+    },
+    "covered=false,facing=south,lit=true,powered=false": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 180
+    },
+    "covered=false,facing=south,lit=true,powered=true": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 180
+    },
+    "covered=false,facing=west,lit=false,powered=false": {
+      "model": "piko:block/infusion_altar",
+      "y": 270
+    },
+    "covered=false,facing=west,lit=false,powered=true": {
+      "model": "piko:block/infusion_altar",
+      "y": 270
+    },
+    "covered=false,facing=west,lit=true,powered=false": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 270
+    },
+    "covered=false,facing=west,lit=true,powered=true": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 270
+    },
+    "covered=true,facing=east,lit=false,powered=false": {
+      "model": "piko:block/infusion_altar",
+      "y": 90
+    },
+    "covered=true,facing=east,lit=false,powered=true": {
+      "model": "piko:block/infusion_altar",
+      "y": 90
+    },
+    "covered=true,facing=east,lit=true,powered=false": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 90
+    },
+    "covered=true,facing=east,lit=true,powered=true": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 90
+    },
+    "covered=true,facing=north,lit=false,powered=false": {
+      "model": "piko:block/infusion_altar"
+    },
+    "covered=true,facing=north,lit=false,powered=true": {
+      "model": "piko:block/infusion_altar"
+    },
+    "covered=true,facing=north,lit=true,powered=false": {
+      "model": "piko:block/infusion_altar_on"
+    },
+    "covered=true,facing=north,lit=true,powered=true": {
+      "model": "piko:block/infusion_altar_on"
+    },
+    "covered=true,facing=south,lit=false,powered=false": {
+      "model": "piko:block/infusion_altar",
+      "y": 180
+    },
+    "covered=true,facing=south,lit=false,powered=true": {
+      "model": "piko:block/infusion_altar",
+      "y": 180
+    },
+    "covered=true,facing=south,lit=true,powered=false": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 180
+    },
+    "covered=true,facing=south,lit=true,powered=true": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 180
+    },
+    "covered=true,facing=west,lit=false,powered=false": {
+      "model": "piko:block/infusion_altar",
+      "y": 270
+    },
+    "covered=true,facing=west,lit=false,powered=true": {
+      "model": "piko:block/infusion_altar",
+      "y": 270
+    },
+    "covered=true,facing=west,lit=true,powered=false": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 270
+    },
+    "covered=true,facing=west,lit=true,powered=true": {
+      "model": "piko:block/infusion_altar_on",
+      "y": 270
+    }
+  }
+}

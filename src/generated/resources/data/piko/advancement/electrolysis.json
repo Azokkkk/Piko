@@ -1,0 +1,34 @@
+{
+  "parent": "piko:pipes",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:electrolyzer"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.electrolysis.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:electrolyzer"
+    },
+    "title": {
+      "translate": "advancements.piko.electrolysis.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

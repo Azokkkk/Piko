@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "formed=false": {
+      "model": "piko:block/crafting_storage_16k_off"
+    },
+    "formed=true": {
+      "model": "piko:block/crafting_storage_16k"
+    }
+  }
+}

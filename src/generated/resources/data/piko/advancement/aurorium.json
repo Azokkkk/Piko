@@ -1,0 +1,34 @@
+{
+  "parent": "piko:archon",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:aurorium_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.aurorium.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "piko:aurorium_ingot"
+    },
+    "title": {
+      "translate": "advancements.piko.aurorium.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

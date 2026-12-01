@@ -1,0 +1,10 @@
+{
+  "catalyst": "pikofarm:quantum_catalyst",
+  "inputs": [],
+  "matter": 6,
+  "product": {
+    "item": "pikofarm:synthetic_crystal"
+  },
+  "rank": 4,
+  "stability": 60
+}

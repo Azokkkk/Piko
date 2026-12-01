@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "piko:pressing",
+  "ingredients": [
+    {
+      "count": 3,
+      "item": "mekanism:hdpe_pellet"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:hdpe_sheet"
+  }
+}

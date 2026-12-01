@@ -1,0 +1,23 @@
+{
+  "catalyst": "pikofarm:nether_catalyst",
+  "inputs": [
+    {
+      "tag": "c:ingots/orichalcum"
+    },
+    {
+      "tag": "c:ores/orichalcum"
+    },
+    {
+      "tag": "c:raw_materials/orichalcum"
+    },
+    {
+      "tag": "c:dusts/orichalcum"
+    }
+  ],
+  "matter": 4,
+  "product": {
+    "tag": "c:ingots/orichalcum"
+  },
+  "rank": 2,
+  "stability": 70
+}

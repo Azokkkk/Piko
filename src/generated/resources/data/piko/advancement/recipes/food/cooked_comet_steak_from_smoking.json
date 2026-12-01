@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_comet_steak": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:comet_steak"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:cooked_comet_steak_from_smoking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_comet_steak"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:cooked_comet_steak_from_smoking"
+    ]
+  }
+}

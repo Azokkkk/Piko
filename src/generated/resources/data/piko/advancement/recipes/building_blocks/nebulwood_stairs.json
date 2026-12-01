@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nebulwood_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:nebulwood_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:nebulwood_stairs"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_nebulwood_planks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:nebulwood_stairs"
+    ]
+  }
+}

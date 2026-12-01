@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:blank_module"
+    },
+    {
+      "item": "piko:cosmic_circuit"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "minecraft:feather"
+    },
+    {
+      "item": "piko:energy_cell"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:flight_module"
+  }
+}

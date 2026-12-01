@@ -1,0 +1,6 @@
+{
+  "parent": "pikofarm:block/m3d/recycler_top",
+  "textures": {
+    "front": "pikofarm:block/recycler_front"
+  }
+}

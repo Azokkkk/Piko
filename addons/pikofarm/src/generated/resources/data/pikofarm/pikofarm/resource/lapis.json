@@ -1,0 +1,15 @@
+{
+  "inputs": [
+    {
+      "tag": "c:gems/lapis"
+    },
+    {
+      "tag": "c:ores/lapis"
+    }
+  ],
+  "product": {
+    "tag": "c:gems/lapis"
+  },
+  "rank": 1,
+  "stability": 90
+}

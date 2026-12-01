@@ -1,0 +1,21 @@
+{
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 2,
+      "tag": "c:dusts/redstone"
+    },
+    {
+      "count": 1,
+      "tag": "c:ingots/copper"
+    },
+    {
+      "count": 1,
+      "tag": "c:nuggets/gold"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "piko:basic_circuit"
+  }
+}

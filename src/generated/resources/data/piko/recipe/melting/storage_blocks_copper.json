@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:storage_blocks/copper"
+  },
+  "result": {
+    "amount": 1296,
+    "id": "piko:molten_copper"
+  }
+}

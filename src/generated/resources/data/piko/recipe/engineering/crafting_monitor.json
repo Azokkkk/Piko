@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "D": {
+      "item": "piko:data_cable"
+    },
+    "G": {
+      "tag": "c:glass_panes"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "AMA",
+    "SDS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:crafting_monitor"
+  }
+}

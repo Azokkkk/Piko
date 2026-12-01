@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/machine_screen",
+  "textures": {
+    "front": "piko:block/forge_controller_front_on"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "minecraft:nether_brick"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:refractory_dust"
+  }
+}

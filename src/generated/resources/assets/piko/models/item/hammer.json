@@ -1,0 +1,47 @@
+{
+  "parent": "piko:item/tool3d/hammer_stellarite",
+  "overrides": [
+    {
+      "model": "piko:item/hammer_stellar_steel",
+      "predicate": {
+        "piko:tier": 0.1
+      }
+    },
+    {
+      "model": "piko:item/hammer_nebulite",
+      "predicate": {
+        "piko:tier": 0.2
+      }
+    },
+    {
+      "model": "piko:item/hammer_orichalcum",
+      "predicate": {
+        "piko:tier": 0.3
+      }
+    },
+    {
+      "model": "piko:item/hammer_astralium",
+      "predicate": {
+        "piko:tier": 0.4
+      }
+    },
+    {
+      "model": "piko:item/hammer_ardent_celestium",
+      "predicate": {
+        "piko:tier": 0.5
+      }
+    },
+    {
+      "model": "piko:item/hammer_aurorium",
+      "predicate": {
+        "piko:tier": 0.6
+      }
+    },
+    {
+      "model": "piko:item/hammer_abyssium",
+      "predicate": {
+        "piko:tier": 0.7
+      }
+    }
+  ]
+}

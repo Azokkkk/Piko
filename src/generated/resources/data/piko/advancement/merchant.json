@@ -1,0 +1,38 @@
+{
+  "parent": "piko:stellaria",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "piko:stellar_merchant"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:villager_trade"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.merchant.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:star_jelly"
+    },
+    "title": {
+      "translate": "advancements.piko.merchant.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

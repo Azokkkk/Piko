@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "piko:block/sunwood_slab"
+    },
+    "type=double": {
+      "model": "piko:block/sunwood_planks"
+    },
+    "type=top": {
+      "model": "piko:block/sunwood_slab_top"
+    }
+  }
+}

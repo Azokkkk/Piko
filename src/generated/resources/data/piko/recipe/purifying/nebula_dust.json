@@ -1,0 +1,13 @@
+{
+  "type": "piko:purifying",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:gems/nebula"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "piko:nebula_dust"
+  }
+}

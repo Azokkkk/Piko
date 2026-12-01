@@ -1,0 +1,27 @@
+{
+  "parent": "piko:abyssium",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.dying_star.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "piko:dying_star_trophy"
+    },
+    "title": {
+      "translate": "advancements.piko.dying_star.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

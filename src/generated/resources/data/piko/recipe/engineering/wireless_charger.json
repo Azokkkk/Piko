@@ -1,0 +1,32 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:energy_cell"
+    },
+    "D": {
+      "item": "piko:data_cable"
+    },
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "H": {
+      "item": "piko:charger"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "NEN",
+    "CHC",
+    "PDP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:wireless_charger"
+  }
+}

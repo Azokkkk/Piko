@@ -1,0 +1,262 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "piko:block/purifier_body"
+      },
+      "when": {
+        "facing": "north",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_body_on"
+      },
+      "when": {
+        "facing": "north",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_top"
+      },
+      "when": {
+        "covered": "false",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_dock"
+      },
+      "when": {
+        "covered": "true",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_screen"
+      },
+      "when": {
+        "facing": "north",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/template/m3d/purifier_led"
+      },
+      "when": {
+        "facing": "north",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_body",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_body_on",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_top",
+        "y": 90
+      },
+      "when": {
+        "covered": "false",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_dock",
+        "y": 90
+      },
+      "when": {
+        "covered": "true",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_screen",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/template/m3d/purifier_led",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_body",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_body_on",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_top",
+        "y": 180
+      },
+      "when": {
+        "covered": "false",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_dock",
+        "y": 180
+      },
+      "when": {
+        "covered": "true",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_screen",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/template/m3d/purifier_led",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_body",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_body_on",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_top",
+        "y": 270
+      },
+      "when": {
+        "covered": "false",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_dock",
+        "y": 270
+      },
+      "when": {
+        "covered": "true",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/purifier_screen",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/template/m3d/purifier_led",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/machine_tier_band_advanced"
+      },
+      "when": {
+        "tier": "advanced"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/machine_tier_band_elite"
+      },
+      "when": {
+        "tier": "elite"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/machine_tier_band_ultimate"
+      },
+      "when": {
+        "tier": "ultimate"
+      }
+    }
+  ]
+}

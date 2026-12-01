@@ -1,0 +1,20 @@
+{
+  "catalyst": "pikofarm:stellar_catalyst",
+  "inputs": [
+    {
+      "tag": "c:ingots/celestium"
+    },
+    {
+      "tag": "c:ores/celestium"
+    },
+    {
+      "tag": "c:raw_materials/celestium"
+    }
+  ],
+  "matter": 8,
+  "product": {
+    "tag": "c:ingots/celestium"
+  },
+  "rank": 3,
+  "stability": 40
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "piko:basic_circuit"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "K": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": [
+    "IGI",
+    "KCK",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "pikofarm:module_bay"
+  }
+}

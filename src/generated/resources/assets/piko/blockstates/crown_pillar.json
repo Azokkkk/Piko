@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "cracks=0": {
+      "model": "piko:block/crown_pillar_0"
+    },
+    "cracks=1": {
+      "model": "piko:block/crown_pillar_1"
+    },
+    "cracks=2": {
+      "model": "piko:block/crown_pillar_2"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:ingots/aurorium"
+  },
+  "result": {
+    "amount": 144,
+    "id": "piko:molten_aurorium"
+  }
+}

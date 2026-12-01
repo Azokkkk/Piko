@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "pikofarm:containment_glass"
+    },
+    "P": {
+      "item": "pikofarm:pikoium_ingot"
+    },
+    "S": {
+      "item": "piko:stellar_steel_ingot"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "GPG",
+    "SGS"
+  ],
+  "result": {
+    "count": 8,
+    "id": "pikofarm:universal_factory_casing"
+  }
+}

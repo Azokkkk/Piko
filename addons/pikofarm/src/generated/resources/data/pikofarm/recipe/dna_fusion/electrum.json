@@ -1,0 +1,12 @@
+{
+  "type": "pikofarm:dna_fusion",
+  "inputs": [
+    {
+      "resource": "pikofarm:gold"
+    },
+    {
+      "resource": "pikofarm:silver"
+    }
+  ],
+  "result": "pikofarm:electrum"
+}

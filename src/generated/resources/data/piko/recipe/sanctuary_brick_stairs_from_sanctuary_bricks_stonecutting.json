@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "piko:sanctuary_bricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "piko:sanctuary_brick_stairs"
+  }
+}

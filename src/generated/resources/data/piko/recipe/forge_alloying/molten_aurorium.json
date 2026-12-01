@@ -1,0 +1,19 @@
+{
+  "type": "piko:forge_alloying",
+  "celsius": 3100,
+  "inputs": [
+    {
+      "amount": 3,
+      "id": "piko:molten_aurorite"
+    },
+    {
+      "amount": 1,
+      "id": "piko:archon_essence"
+    }
+  ],
+  "plasma": 16,
+  "result": {
+    "amount": 4,
+    "id": "piko:molten_aurorium"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "piko:storage",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:inventory_interface"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.inventory_interface.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:inventory_interface"
+    },
+    "title": {
+      "translate": "advancements.piko.inventory_interface.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

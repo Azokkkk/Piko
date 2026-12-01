@@ -1,0 +1,27 @@
+{
+  "parent": "piko:ardent_celestium",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.archon.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "piko:archon_halo"
+    },
+    "title": {
+      "translate": "advancements.piko.archon.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

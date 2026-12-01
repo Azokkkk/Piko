@@ -1,0 +1,22 @@
+{
+  "type": "pikofarm:catalyst_generating",
+  "ingredients": [
+    {
+      "item": "pikofarm:raw_matter",
+      "count": 4
+    },
+    {
+      "item": "minecraft:quartz",
+      "count": 2
+    },
+    {
+      "item": "minecraft:amethyst_shard",
+      "count": 2
+    }
+  ],
+  "result": {
+    "id": "pikofarm:crystal_catalyst",
+    "count": 1
+  },
+  "time": 200
+}

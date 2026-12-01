@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:ingots/iron"
+  },
+  "result": {
+    "amount": 144,
+    "id": "piko:molten_iron"
+  }
+}

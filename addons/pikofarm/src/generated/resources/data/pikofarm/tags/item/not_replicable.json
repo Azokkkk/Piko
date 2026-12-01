@@ -1,0 +1,65 @@
+{
+  "values": [
+    "minecraft:dragon_egg",
+    {
+      "id": "#c:ingots/abyssite",
+      "required": false
+    },
+    {
+      "id": "#c:ores/abyssite",
+      "required": false
+    },
+    {
+      "id": "#c:raw_materials/abyssite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/abyssium",
+      "required": false
+    },
+    {
+      "id": "#c:ores/abyssium",
+      "required": false
+    },
+    {
+      "id": "#c:raw_materials/abyssium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/aurorite",
+      "required": false
+    },
+    {
+      "id": "#c:ores/aurorite",
+      "required": false
+    },
+    {
+      "id": "#c:raw_materials/aurorite",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/aurorium",
+      "required": false
+    },
+    {
+      "id": "#c:ores/aurorium",
+      "required": false
+    },
+    {
+      "id": "#c:raw_materials/aurorium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/ardent_celestium",
+      "required": false
+    },
+    {
+      "id": "#c:ores/ardent_celestium",
+      "required": false
+    },
+    {
+      "id": "#c:raw_materials/ardent_celestium",
+      "required": false
+    }
+  ]
+}

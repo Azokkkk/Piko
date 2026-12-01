@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "piko:block/astral_stone",
+    "side": "piko:block/nebula_grass_side",
+    "top": "piko:block/nebula_grass_top"
+  }
+}

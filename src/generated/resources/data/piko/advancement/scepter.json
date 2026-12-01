@@ -1,0 +1,34 @@
+{
+  "parent": "piko:vault",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:stellar_scepter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.scepter.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "piko:stellar_scepter"
+    },
+    "title": {
+      "translate": "advancements.piko.scepter.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

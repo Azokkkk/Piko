@@ -1,0 +1,21 @@
+{
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "piko:cosmic_circuit"
+    },
+    {
+      "count": 4,
+      "tag": "c:storage_blocks/emerald"
+    },
+    {
+      "count": 4,
+      "item": "minecraft:echo_shard"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:experience_disk_10m"
+  }
+}

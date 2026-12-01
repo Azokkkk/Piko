@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "piko:stellar_core"
+    },
+    "G": {
+      "item": "minecraft:tinted_glass"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "S": {
+      "tag": "c:ingots/stellarite"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "PGP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:nova_helmet"
+  }
+}

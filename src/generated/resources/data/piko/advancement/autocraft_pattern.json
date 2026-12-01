@@ -1,0 +1,45 @@
+{
+  "parent": "piko:autocraft",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:crafting_pattern"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:processing_pattern"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.autocraft_pattern.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:crafting_pattern"
+    },
+    "title": {
+      "translate": "advancements.piko.autocraft_pattern.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0",
+      "item_1"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

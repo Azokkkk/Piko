@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "piko:advanced_circuit"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PEP",
+    "PCP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:teleport_card"
+  }
+}

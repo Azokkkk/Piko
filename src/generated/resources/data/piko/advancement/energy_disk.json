@@ -1,0 +1,67 @@
+{
+  "parent": "piko:storage",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:energy_disk_4m"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:energy_disk_32m"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_2": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:energy_disk_256m"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_3": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:energy_disk_2048m"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.energy_disk.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:energy_disk_4m"
+    },
+    "title": {
+      "translate": "advancements.piko.energy_disk.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0",
+      "item_1",
+      "item_2",
+      "item_3"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

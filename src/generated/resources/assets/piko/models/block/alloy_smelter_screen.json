@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/alloy_smelter_screen",
+  "textures": {
+    "front": "piko:block/alloy_smelter_front_on"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "B": {
+      "item": "piko:blank_pattern"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "T": {
+      "item": "minecraft:crafting_table"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "TMT",
+    "PAP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:pattern_encoder"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "parent": "minecraft:item/generated",
+  "overrides": [
+    {
+      "model": "piko:item/stellar_helmet_stellar_steel",
+      "predicate": {
+        "piko:tier": 0.1
+      }
+    },
+    {
+      "model": "piko:item/stellar_helmet_nebulite",
+      "predicate": {
+        "piko:tier": 0.2
+      }
+    },
+    {
+      "model": "piko:item/stellar_helmet_orichalcum",
+      "predicate": {
+        "piko:tier": 0.3
+      }
+    },
+    {
+      "model": "piko:item/stellar_helmet_astralium",
+      "predicate": {
+        "piko:tier": 0.4
+      }
+    },
+    {
+      "model": "piko:item/stellar_helmet_ardent_celestium",
+      "predicate": {
+        "piko:tier": 0.5
+      }
+    },
+    {
+      "model": "piko:item/stellar_helmet_aurorium",
+      "predicate": {
+        "piko:tier": 0.6
+      }
+    },
+    {
+      "model": "piko:item/stellar_helmet_abyssium",
+      "predicate": {
+        "piko:tier": 0.7
+      }
+    }
+  ],
+  "textures": {
+    "layer0": "piko:item/armor/stellar_helmet_stellarite"
+  }
+}

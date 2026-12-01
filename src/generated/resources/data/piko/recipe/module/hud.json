@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:blank_module"
+    },
+    {
+      "item": "minecraft:tinted_glass"
+    },
+    {
+      "item": "piko:advanced_circuit"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:hud_module"
+  }
+}

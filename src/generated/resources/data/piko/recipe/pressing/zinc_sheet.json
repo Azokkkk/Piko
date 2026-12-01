@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createaddition"
+    }
+  ],
+  "type": "piko:pressing",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:ingots/zinc"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "createaddition:zinc_sheet"
+  }
+}

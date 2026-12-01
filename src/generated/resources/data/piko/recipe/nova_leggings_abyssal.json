@@ -1,0 +1,23 @@
+{
+  "type": "piko:nova_abyssal_upgrade",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "piko:nova_leggings"
+    },
+    {
+      "type": "neoforge:components",
+      "components": {
+        "piko:tool_tier": "piko:abyssium"
+      },
+      "items": "piko:stellar_leggings"
+    }
+  ],
+  "result": {
+    "components": {
+      "piko:abyssal": {}
+    },
+    "count": 1,
+    "id": "piko:nova_leggings"
+  }
+}

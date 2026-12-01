@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "piko:nebula_dust"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:pikocat_bell"
+  }
+}

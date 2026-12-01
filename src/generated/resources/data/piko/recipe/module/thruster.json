@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:blank_module"
+    },
+    {
+      "item": "piko:steel_gas_pipe"
+    },
+    {
+      "item": "minecraft:firework_rocket"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "piko:elite_circuit"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:thruster_module"
+  }
+}

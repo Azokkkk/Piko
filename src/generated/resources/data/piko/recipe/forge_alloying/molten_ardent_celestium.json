@@ -1,0 +1,19 @@
+{
+  "type": "piko:forge_alloying",
+  "celsius": 2800,
+  "inputs": [
+    {
+      "amount": 3,
+      "id": "piko:molten_celestium"
+    },
+    {
+      "amount": 1,
+      "id": "piko:guardian_essence"
+    }
+  ],
+  "plasma": 12,
+  "result": {
+    "amount": 4,
+    "id": "piko:molten_ardent_celestium"
+  }
+}

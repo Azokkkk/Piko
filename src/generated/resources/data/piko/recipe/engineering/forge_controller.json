@@ -1,0 +1,26 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "B": {
+      "item": "piko:forge_bricks"
+    },
+    "C": {
+      "item": "piko:copper_coil"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "T": {
+      "item": "piko:thermal_circuit"
+    }
+  },
+  "pattern": [
+    "BTB",
+    "CMC",
+    "BTB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:forge_controller"
+  }
+}

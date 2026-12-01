@@ -1,0 +1,13 @@
+{
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:ingots/gold"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:gold_dust"
+  }
+}

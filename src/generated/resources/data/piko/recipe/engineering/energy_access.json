@@ -1,0 +1,25 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:data_cable"
+    },
+    "E": {
+      "item": "piko:energy_cell"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    }
+  },
+  "pattern": [
+    "PEP",
+    "RCR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:energy_access"
+  }
+}

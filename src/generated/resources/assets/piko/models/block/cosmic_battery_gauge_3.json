@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/battery_gauge_3",
+  "textures": {
+    "bar": "piko:block/cosmic_battery_side"
+  }
+}

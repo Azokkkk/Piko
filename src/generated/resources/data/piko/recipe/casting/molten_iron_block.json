@@ -1,0 +1,14 @@
+{
+  "type": "piko:casting",
+  "fluid": {
+    "amount": 1296,
+    "id": "piko:molten_iron"
+  },
+  "mold": {
+    "item": "piko:block_mold"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:iron_block"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/disk_drive_screen",
+  "textures": {
+    "front": "piko:block/disk_drive_front_on"
+  }
+}

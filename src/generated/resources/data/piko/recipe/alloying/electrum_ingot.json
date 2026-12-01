@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createaddition"
+    }
+  ],
+  "type": "piko:alloying",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:ingots/gold"
+    },
+    {
+      "count": 1,
+      "tag": "c:ingots/silver"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "createaddition:electrum_ingot"
+  }
+}

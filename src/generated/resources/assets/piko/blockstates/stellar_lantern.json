@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "piko:block/stellar_lantern"
+    }
+  }
+}

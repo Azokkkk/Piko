@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "piko:block/leviathan_trophy",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "piko:block/leviathan_trophy"
+    },
+    "facing=south": {
+      "model": "piko:block/leviathan_trophy",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "piko:block/leviathan_trophy",
+      "y": 270
+    }
+  }
+}

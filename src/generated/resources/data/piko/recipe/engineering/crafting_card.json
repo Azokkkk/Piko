@@ -1,0 +1,26 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "B": {
+      "item": "piko:blank_pattern"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "T": {
+      "item": "minecraft:crafting_table"
+    }
+  },
+  "pattern": [
+    " B ",
+    "ATA",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:crafting_card"
+  }
+}

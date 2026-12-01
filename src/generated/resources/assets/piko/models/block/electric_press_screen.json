@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/electric_press_screen",
+  "textures": {
+    "front": "piko:block/electric_press_front_on"
+  }
+}

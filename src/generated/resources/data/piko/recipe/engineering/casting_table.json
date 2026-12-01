@@ -1,0 +1,23 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "B": {
+      "item": "piko:forge_bricks"
+    },
+    "K": {
+      "item": "minecraft:cauldron"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "BKB",
+    "B B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:casting_table"
+  }
+}

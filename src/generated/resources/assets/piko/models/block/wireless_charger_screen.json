@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/wireless_charger_screen",
+  "textures": {
+    "front": "piko:block/wireless_charger_front_on"
+  }
+}

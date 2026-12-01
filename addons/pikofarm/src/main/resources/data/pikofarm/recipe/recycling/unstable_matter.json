@@ -1,0 +1,14 @@
+{
+  "type": "pikofarm:recycling",
+  "ingredients": [
+    {
+      "item": "pikofarm:unstable_matter",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pikofarm:matter_waste",
+    "count": 1
+  },
+  "time": 300
+}

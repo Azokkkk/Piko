@@ -1,0 +1,13 @@
+{
+  "alloy": true,
+  "inputs": [
+    {
+      "tag": "c:ingots/bronze"
+    }
+  ],
+  "product": {
+    "tag": "c:ingots/bronze"
+  },
+  "rank": 1,
+  "stability": 90
+}

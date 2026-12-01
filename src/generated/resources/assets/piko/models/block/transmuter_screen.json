@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/transmuter_screen",
+  "textures": {
+    "front": "piko:block/transmuter_front_on"
+  }
+}

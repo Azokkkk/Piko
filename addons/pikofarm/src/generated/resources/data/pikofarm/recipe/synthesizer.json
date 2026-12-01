@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:cauldron"
+    },
+    "C": {
+      "item": "piko:basic_circuit"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "K": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "KCK",
+    "KAK"
+  ],
+  "result": {
+    "count": 1,
+    "id": "pikofarm:synthesizer"
+  }
+}

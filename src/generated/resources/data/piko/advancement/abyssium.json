@@ -1,0 +1,34 @@
+{
+  "parent": "piko:void_leviathan",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:abyssium_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.abyssium.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "piko:abyssium_ingot"
+    },
+    "title": {
+      "translate": "advancements.piko.abyssium.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

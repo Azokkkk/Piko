@@ -1,0 +1,27 @@
+{
+  "parent": "pikofarm:rank_two",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.rank_three.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:quantum_module"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.rank_three.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

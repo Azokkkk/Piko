@@ -1,0 +1,67 @@
+{
+  "parent": "piko:epic",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:stellar_helmet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:stellar_chestplate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_2": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:stellar_leggings"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_3": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:stellar_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.stellar_armor.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:stellar_chestplate"
+    },
+    "title": {
+      "translate": "advancements.piko.stellar_armor.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0",
+      "item_1",
+      "item_2",
+      "item_3"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,21 @@
+{
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 2,
+      "item": "piko:cosmic_circuit"
+    },
+    {
+      "count": 4,
+      "item": "piko:astralium_ingot"
+    },
+    {
+      "count": 1,
+      "tag": "c:storage_blocks/stellarite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:bulk_disk"
+  }
+}

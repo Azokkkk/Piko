@@ -1,0 +1,1 @@
+{"parent":"block/block","textures":{"particle":"#front"},"elements":[{"from":[5,4.5,0.4],"to":[11,11,0.5],"shade":false,"faces":{"north":{"uv":[5,5,11,12],"texture":"#front"}},"neoforge_data":{"block_light":15,"sky_light":15}}]}

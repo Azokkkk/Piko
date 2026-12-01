@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "piko:block/nebulwood_slab"
+    },
+    "type=double": {
+      "model": "piko:block/nebulwood_planks"
+    },
+    "type=top": {
+      "model": "piko:block/nebulwood_slab_top"
+    }
+  }
+}

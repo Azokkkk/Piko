@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:glass_panes"
+    },
+    {
+      "tag": "c:glass_panes"
+    },
+    {
+      "tag": "c:leathers"
+    },
+    {
+      "item": "piko:stellarite_ingot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:pikocat_goggles"
+  }
+}

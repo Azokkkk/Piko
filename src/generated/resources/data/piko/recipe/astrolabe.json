@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "minecraft:compass"
+    },
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "I": {
+      "tag": "c:ingots/celestium"
+    },
+    "S": {
+      "item": "piko:celestial_shard"
+    }
+  },
+  "pattern": [
+    "GSG",
+    "ICI",
+    "GSG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:astrolabe"
+  }
+}

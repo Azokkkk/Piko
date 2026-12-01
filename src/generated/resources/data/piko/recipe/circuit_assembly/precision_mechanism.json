@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:plates/gold"
+    },
+    {
+      "count": 5,
+      "item": "create:cogwheel"
+    },
+    {
+      "count": 5,
+      "item": "create:large_cogwheel"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:precision_mechanism"
+  }
+}

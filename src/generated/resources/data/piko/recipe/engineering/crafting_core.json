@@ -1,0 +1,26 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "D": {
+      "item": "piko:data_cable"
+    },
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    }
+  },
+  "pattern": [
+    "DED",
+    "NMN",
+    "DED"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:crafting_core"
+  }
+}

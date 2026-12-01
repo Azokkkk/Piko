@@ -1,0 +1,34 @@
+{
+  "parent": "piko:stellaria",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:raw_celestium"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.celestium.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:raw_celestium"
+    },
+    "title": {
+      "translate": "advancements.piko.celestium.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

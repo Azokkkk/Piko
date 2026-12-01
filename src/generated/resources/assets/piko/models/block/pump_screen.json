@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/pump_screen",
+  "textures": {
+    "front": "piko:block/pump_front_on"
+  }
+}

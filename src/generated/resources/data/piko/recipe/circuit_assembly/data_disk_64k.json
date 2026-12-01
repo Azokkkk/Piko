@@ -1,0 +1,21 @@
+{
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "piko:cosmic_circuit"
+    },
+    {
+      "count": 16,
+      "tag": "c:gems/nebula"
+    },
+    {
+      "count": 1,
+      "tag": "c:storage_blocks/stellarite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:data_disk_64k"
+  }
+}

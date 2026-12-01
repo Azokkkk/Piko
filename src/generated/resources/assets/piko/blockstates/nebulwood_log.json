@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "piko:block/nebulwood_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "piko:block/nebulwood_log"
+    },
+    "axis=z": {
+      "model": "piko:block/nebulwood_log_horizontal",
+      "x": 90
+    }
+  }
+}

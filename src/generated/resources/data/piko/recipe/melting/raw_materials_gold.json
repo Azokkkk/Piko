@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:raw_materials/gold"
+  },
+  "result": {
+    "amount": 216,
+    "id": "piko:molten_gold"
+  }
+}

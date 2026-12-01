@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:reactor_casing"
+    },
+    {
+      "item": "piko:cosmic_cable"
+    },
+    {
+      "item": "piko:energy_cell"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:reactor_port"
+  }
+}

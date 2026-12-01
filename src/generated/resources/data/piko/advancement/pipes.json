@@ -1,0 +1,45 @@
+{
+  "parent": "piko:machines",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:copper_item_pipe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:copper_fluid_pipe"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.pipes.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:copper_item_pipe"
+    },
+    "title": {
+      "translate": "advancements.piko.pipes.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0",
+      "item_1"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

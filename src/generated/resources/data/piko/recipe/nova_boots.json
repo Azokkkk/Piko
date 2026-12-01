@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "piko:stellar_core"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "S": {
+      "tag": "c:ingots/stellarite"
+    }
+  },
+  "pattern": [
+    "S S",
+    "PCP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:nova_boots"
+  }
+}

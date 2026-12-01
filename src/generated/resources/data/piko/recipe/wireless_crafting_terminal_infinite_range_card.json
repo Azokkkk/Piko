@@ -1,0 +1,19 @@
+{
+  "type": "piko:wireless_card",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "piko:wireless_crafting_terminal"
+    },
+    {
+      "item": "piko:infinite_range_card"
+    }
+  ],
+  "result": {
+    "components": {
+      "piko:wireless_range_card": 1
+    },
+    "count": 1,
+    "id": "piko:wireless_crafting_terminal"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "S": {
+      "item": "minecraft:spyglass"
+    },
+    "W": {
+      "item": "piko:starwood_planks"
+    }
+  },
+  "pattern": [
+    "GSG",
+    " W ",
+    "W W"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:telescope"
+  }
+}

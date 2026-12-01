@@ -1,0 +1,160 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal"
+      },
+      "when": {
+        "facing": "north",
+        "mounted": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_mounted"
+      },
+      "when": {
+        "facing": "north",
+        "mounted": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_socket_back"
+      },
+      "when": {
+        "facing": "north",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_socket_top"
+      },
+      "when": {
+        "facing": "north",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "mounted": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_mounted",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "mounted": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_socket_back",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_socket_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "mounted": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_mounted",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "mounted": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_socket_back",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_socket_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "mounted": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_mounted",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "mounted": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_socket_back",
+        "y": 270
+      },
+      "when": {
+        "east": "true",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/crafting_terminal_socket_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "up": "true"
+      }
+    }
+  ]
+}

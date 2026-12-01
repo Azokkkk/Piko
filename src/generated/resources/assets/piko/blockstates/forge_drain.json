@@ -1,0 +1,199 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "piko:block/forge_drain"
+      },
+      "when": {
+        "facing": "north",
+        "open": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_closed"
+      },
+      "when": {
+        "facing": "north",
+        "open": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_always"
+      },
+      "when": {
+        "facing": "north",
+        "redstone": "always"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_with_signal"
+      },
+      "when": {
+        "facing": "north",
+        "redstone": "with_signal"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_without_signal"
+      },
+      "when": {
+        "facing": "north",
+        "redstone": "without_signal"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "open": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_closed",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "open": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_always",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "redstone": "always"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_with_signal",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "redstone": "with_signal"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_without_signal",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "redstone": "without_signal"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "open": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_closed",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "open": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_always",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "redstone": "always"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_with_signal",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "redstone": "with_signal"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_without_signal",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "redstone": "without_signal"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "open": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_closed",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "open": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_always",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "redstone": "always"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_with_signal",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "redstone": "with_signal"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/forge_drain_led_without_signal",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "redstone": "without_signal"
+      }
+    }
+  ]
+}

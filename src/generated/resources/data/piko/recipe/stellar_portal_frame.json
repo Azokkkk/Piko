@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "A": {
+      "tag": "c:gems/astralite"
+    },
+    "O": {
+      "tag": "c:obsidians"
+    },
+    "S": {
+      "tag": "c:ingots/stellar_steel"
+    }
+  },
+  "pattern": [
+    "OAO",
+    "ASA",
+    "OAO"
+  ],
+  "result": {
+    "count": 4,
+    "id": "piko:stellar_portal_frame"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mysticalagriculture"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "tag": "c:ingots/astralium"
+    },
+    "S": {
+      "item": "piko:stellar_core"
+    },
+    "X": {
+      "item": "mysticalagriculture:prosperity_seed_base"
+    }
+  },
+  "pattern": [
+    " S ",
+    "AXA",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:stellar_seed_base"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "piko:alloying",
+  "ingredients": [
+    {
+      "count": 4,
+      "tag": "c:dusts/iron"
+    },
+    {
+      "count": 1,
+      "tag": "minecraft:coals"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "piko:steel_ingot"
+  }
+}

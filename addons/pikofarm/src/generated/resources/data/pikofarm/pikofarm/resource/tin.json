@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "tag": "c:ingots/tin"
+    },
+    {
+      "tag": "c:ores/tin"
+    },
+    {
+      "tag": "c:raw_materials/tin"
+    },
+    {
+      "tag": "c:dusts/tin"
+    }
+  ],
+  "product": {
+    "tag": "c:ingots/tin"
+  },
+  "rank": 1,
+  "stability": 95
+}

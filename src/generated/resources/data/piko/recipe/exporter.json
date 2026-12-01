@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "piko:basic_circuit"
+    },
+    "C": {
+      "item": "piko:data_cable"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "BCB",
+    "PHP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:exporter"
+  }
+}

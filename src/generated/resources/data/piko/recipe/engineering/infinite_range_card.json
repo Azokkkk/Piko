@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:cosmic_circuit"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "S": {
+      "item": "piko:stellar_core"
+    },
+    "Y": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "pattern": [
+    "NYN",
+    "PCP",
+    "NSN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:infinite_range_card"
+  }
+}

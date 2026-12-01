@@ -1,0 +1,22 @@
+{
+  "inputs": [
+    {
+      "tag": "c:ingots/copper"
+    },
+    {
+      "tag": "c:ores/copper"
+    },
+    {
+      "tag": "c:raw_materials/copper"
+    },
+    {
+      "tag": "c:dusts/copper"
+    }
+  ],
+  "matter": 1,
+  "product": {
+    "tag": "c:ingots/copper"
+  },
+  "rank": 1,
+  "stability": 98
+}

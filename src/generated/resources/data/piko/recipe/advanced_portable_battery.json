@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "B": {
+      "item": "piko:basic_portable_battery"
+    },
+    "E": {
+      "item": "piko:energy_cell"
+    },
+    "S": {
+      "item": "piko:stellarite_ingot"
+    }
+  },
+  "pattern": [
+    "SES",
+    "ABA",
+    "SES"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:advanced_portable_battery"
+  }
+}

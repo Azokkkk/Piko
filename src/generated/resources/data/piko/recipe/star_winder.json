@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:white_dwarf_ash"
+    },
+    {
+      "item": "piko:white_dwarf_ash"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "minecraft:clock"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:star_winder"
+  }
+}

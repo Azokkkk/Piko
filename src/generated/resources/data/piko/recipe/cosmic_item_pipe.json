@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "piko:cosmic_alloy"
+    },
+    "T": {
+      "item": "piko:steel_item_pipe"
+    }
+  },
+  "pattern": [
+    "TTT",
+    "TMT",
+    "TTT"
+  ],
+  "result": {
+    "count": 8,
+    "id": "piko:cosmic_item_pipe"
+  }
+}

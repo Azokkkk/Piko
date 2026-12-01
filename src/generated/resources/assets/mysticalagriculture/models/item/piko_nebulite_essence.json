@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "piko:item/mystical/nebulite_essence"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 2,
+      "item": "minecraft:deepslate_lapis_ore"
+    }
+  ],
+  "result": {
+    "count": 25,
+    "id": "minecraft:lapis_lazuli"
+  }
+}

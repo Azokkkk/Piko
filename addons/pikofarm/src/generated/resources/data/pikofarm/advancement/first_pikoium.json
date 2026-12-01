@@ -1,0 +1,27 @@
+{
+  "parent": "pikofarm:piko_technology",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.first_pikoium.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:pikoium_ingot"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.first_pikoium.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

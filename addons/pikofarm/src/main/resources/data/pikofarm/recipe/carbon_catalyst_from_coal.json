@@ -1,0 +1,13 @@
+{
+  "type": "piko:pressing",
+  "ingredients": [
+    {
+      "tag": "minecraft:coals",
+      "count": 2
+    }
+  ],
+  "result": {
+    "id": "pikofarm:carbon_catalyst",
+    "count": 1
+  }
+}

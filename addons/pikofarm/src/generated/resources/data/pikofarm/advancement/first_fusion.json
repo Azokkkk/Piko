@@ -1,0 +1,27 @@
+{
+  "parent": "pikofarm:chamber_formed",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.first_fusion.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:containment_glass"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.first_fusion.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

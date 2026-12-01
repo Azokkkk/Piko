@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "exclusion_zone": {
+      "chunk_count": 10,
+      "other_set": "piko:abyss"
+    },
+    "salt": 20261128,
+    "separation": 48,
+    "spacing": 128
+  },
+  "structures": [
+    {
+      "structure": "piko:gravity_well",
+      "weight": 1
+    }
+  ]
+}

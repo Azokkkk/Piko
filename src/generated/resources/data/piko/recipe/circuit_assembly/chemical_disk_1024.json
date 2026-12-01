@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "piko:cosmic_circuit"
+    },
+    {
+      "count": 16,
+      "tag": "c:glass_blocks"
+    },
+    {
+      "count": 4,
+      "tag": "c:ingots/stellarite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:chemical_disk_1024"
+  }
+}

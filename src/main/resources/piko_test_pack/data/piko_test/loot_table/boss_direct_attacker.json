@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [ { "type": "minecraft:item", "name": "minecraft:diamond" } ],
+      "conditions": [
+        { "condition": "minecraft:entity_properties", "entity": "direct_attacker", "predicate": { "type": "minecraft:player" } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "piko:transmuting",
+  "ingredients": [
+    {
+      "count": 2,
+      "tag": "c:dusts/orichalcum"
+    },
+    {
+      "count": 1,
+      "tag": "c:ender_pearls"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:astralite_shard"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "tag": "c:ingots/lead"
+    },
+    {
+      "tag": "c:ores/lead"
+    },
+    {
+      "tag": "c:raw_materials/lead"
+    },
+    {
+      "tag": "c:dusts/lead"
+    }
+  ],
+  "product": {
+    "tag": "c:ingots/lead"
+  },
+  "rank": 1,
+  "stability": 95
+}

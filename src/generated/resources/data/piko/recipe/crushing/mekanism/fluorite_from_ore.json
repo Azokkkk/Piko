@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:ores/fluorite"
+    }
+  ],
+  "result": {
+    "count": 6,
+    "id": "mekanism:fluorite_gem"
+  }
+}

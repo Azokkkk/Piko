@@ -1,0 +1,13 @@
+{
+  "type": "piko:purifying",
+  "ingredients": [
+    {
+      "count": 2,
+      "tag": "c:raw_materials/stellarite"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "piko:stellarite_ingot"
+  }
+}

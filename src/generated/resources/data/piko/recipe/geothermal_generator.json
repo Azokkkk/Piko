@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "piko:basic_circuit"
+    },
+    "C": {
+      "item": "piko:combustion_generator"
+    },
+    "M": {
+      "item": "minecraft:magma_block"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "U": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "pattern": [
+    "PUP",
+    "MCM",
+    "PBP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:geothermal_generator"
+  }
+}

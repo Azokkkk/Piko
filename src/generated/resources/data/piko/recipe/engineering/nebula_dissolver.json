@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:cosmic_circuit"
+    },
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "I": {
+      "item": "piko:chemical_injector"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    }
+  },
+  "pattern": [
+    "NEN",
+    "IMI",
+    "NCN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:nebula_dissolver"
+  }
+}

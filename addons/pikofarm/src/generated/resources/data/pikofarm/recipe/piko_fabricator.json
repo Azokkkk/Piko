@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "piko:cosmic_circuit"
+    },
+    "G": {
+      "item": "pikofarm:containment_glass"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "S": {
+      "item": "piko:stellar_steel_ingot"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "GMG",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "pikofarm:piko_fabricator"
+  }
+}

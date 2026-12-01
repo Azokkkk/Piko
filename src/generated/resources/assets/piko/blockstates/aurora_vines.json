@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "tip=false": {
+      "model": "piko:block/aurora_vines"
+    },
+    "tip=true": {
+      "model": "piko:block/aurora_vines_tip"
+    }
+  }
+}

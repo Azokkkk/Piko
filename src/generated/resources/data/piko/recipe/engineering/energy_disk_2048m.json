@@ -1,0 +1,26 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:celestium_ingot"
+    },
+    "F": {
+      "item": "piko:deuterium_fusion_cell"
+    },
+    "K": {
+      "item": "piko:cosmic_battery"
+    },
+    "S": {
+      "item": "piko:stellar_core"
+    }
+  },
+  "pattern": [
+    "CFC",
+    "KSK",
+    "CFC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:energy_disk_2048m"
+  }
+}

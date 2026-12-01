@@ -1,0 +1,116 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "piko:block/importer",
+        "x": 90
+      },
+      "when": {
+        "facing": "down"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer",
+        "x": 270
+      },
+      "when": {
+        "facing": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer"
+      },
+      "when": {
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer",
+        "y": 180
+      },
+      "when": {
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer",
+        "y": 270
+      },
+      "when": {
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer",
+        "y": 90
+      },
+      "when": {
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer_socket",
+        "x": 90
+      },
+      "when": {
+        "down": "true",
+        "facing": "up|north|south|west|east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer_socket",
+        "x": 270
+      },
+      "when": {
+        "facing": "down|north|south|west|east",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer_socket"
+      },
+      "when": {
+        "facing": "down|up|south|west|east",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer_socket",
+        "y": 180
+      },
+      "when": {
+        "facing": "down|up|north|west|east",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer_socket",
+        "y": 270
+      },
+      "when": {
+        "facing": "down|up|north|south|east",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/importer_socket",
+        "y": 90
+      },
+      "when": {
+        "east": "true",
+        "facing": "down|up|north|south|west"
+      }
+    }
+  ]
+}

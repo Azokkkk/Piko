@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/circuit_assembler_screen",
+  "textures": {
+    "front": "piko:block/circuit_assembler_front_on"
+  }
+}

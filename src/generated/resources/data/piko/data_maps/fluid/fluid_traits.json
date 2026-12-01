@@ -1,0 +1,157 @@
+{
+  "values": {
+    "piko:archon_essence": {
+      "celsius": 1600,
+      "color": "#FFFFE08A"
+    },
+    "piko:coolant": {
+      "color": "#FF5FD0FF"
+    },
+    "piko:deuterium": {
+      "color": "#FF7FA0FF",
+      "gas": true
+    },
+    "piko:ether": {
+      "color": "#FFA0FFE8"
+    },
+    "piko:guardian_essence": {
+      "celsius": 1600,
+      "color": "#FFB48CFF"
+    },
+    "piko:heavy_water": {
+      "color": "#FF2A4FB8"
+    },
+    "piko:hydrogen": {
+      "color": "#FFD8F4FF",
+      "gas": true
+    },
+    "piko:leviathan_essence": {
+      "celsius": 1600,
+      "color": "#FF4B2C9E"
+    },
+    "piko:liquid_nebula": {
+      "celsius": 1600,
+      "color": "#FFFF4FD8",
+      "ingot": "piko:nebula_crystal",
+      "molten": true
+    },
+    "piko:molten_abyssite": {
+      "celsius": 2700,
+      "color": "#FF8A6CFF",
+      "ingot": "piko:abyssite_ingot",
+      "molten": true
+    },
+    "piko:molten_abyssium": {
+      "celsius": 3400,
+      "color": "#FF5B3FD8",
+      "ingot": "piko:abyssium_ingot",
+      "molten": true
+    },
+    "piko:molten_ardent_celestium": {
+      "celsius": 2800,
+      "color": "#FFFF8A5C",
+      "ingot": "piko:ardent_celestium_ingot",
+      "molten": true
+    },
+    "piko:molten_astralite": {
+      "block": "piko:astralite_block",
+      "celsius": 2200,
+      "color": "#FF7FE8FF",
+      "ingot": "piko:astralite_shard",
+      "molten": true
+    },
+    "piko:molten_astralium": {
+      "celsius": 2600,
+      "color": "#FFE8F6FF",
+      "ingot": "piko:astralium_ingot",
+      "molten": true
+    },
+    "piko:molten_aurorite": {
+      "celsius": 2400,
+      "color": "#FF6CFFB8",
+      "ingot": "piko:aurorite_ingot",
+      "molten": true
+    },
+    "piko:molten_aurorium": {
+      "celsius": 3100,
+      "color": "#FF8CFFD0",
+      "ingot": "piko:aurorium_ingot",
+      "molten": true
+    },
+    "piko:molten_celestium": {
+      "celsius": 2000,
+      "color": "#FF7FD8FF",
+      "ingot": "piko:celestium_ingot",
+      "molten": true
+    },
+    "piko:molten_copper": {
+      "block": "minecraft:copper_block",
+      "celsius": 900,
+      "color": "#FFE07A4A",
+      "ingot": "minecraft:copper_ingot",
+      "molten": true
+    },
+    "piko:molten_gold": {
+      "block": "minecraft:gold_block",
+      "celsius": 900,
+      "color": "#FFFFD23A",
+      "ingot": "minecraft:gold_ingot",
+      "molten": true
+    },
+    "piko:molten_iron": {
+      "block": "minecraft:iron_block",
+      "celsius": 1100,
+      "color": "#FFE8833A",
+      "ingot": "minecraft:iron_ingot",
+      "molten": true
+    },
+    "piko:molten_nebulite": {
+      "celsius": 1800,
+      "color": "#FFD24FFF",
+      "ingot": "piko:nebulite_ingot",
+      "molten": true
+    },
+    "piko:molten_orichalcum": {
+      "block": "piko:orichalcum_block",
+      "celsius": 1800,
+      "color": "#FFFF9A3C",
+      "ingot": "piko:orichalcum_ingot",
+      "molten": true
+    },
+    "piko:molten_steel": {
+      "block": "piko:steel_block",
+      "celsius": 1300,
+      "color": "#FFC9A08A",
+      "ingot": "piko:steel_ingot",
+      "molten": true
+    },
+    "piko:molten_stellar_steel": {
+      "celsius": 1500,
+      "color": "#FFB48CFF",
+      "ingot": "piko:stellar_steel_ingot",
+      "molten": true
+    },
+    "piko:molten_stellarite": {
+      "block": "piko:stellarite_block",
+      "celsius": 1400,
+      "color": "#FF9B5CFF",
+      "ingot": "piko:stellarite_ingot",
+      "molten": true
+    },
+    "piko:nebula_gas": {
+      "color": "#FFE88CFF",
+      "gas": true
+    },
+    "piko:oxygen": {
+      "color": "#FF8FC4FF",
+      "gas": true
+    },
+    "piko:steam": {
+      "color": "#FFE6E6EE",
+      "gas": true
+    },
+    "piko:stellar_plasma": {
+      "color": "#FFFF5FD0"
+    }
+  }
+}

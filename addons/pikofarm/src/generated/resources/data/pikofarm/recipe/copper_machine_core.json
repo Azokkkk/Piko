@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "K": {
+      "tag": "c:ingots/copper"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    }
+  },
+  "pattern": [
+    "KIK",
+    "IMI",
+    "KIK"
+  ],
+  "result": {
+    "count": 4,
+    "id": "pikofarm:copper_machine_core"
+  }
+}

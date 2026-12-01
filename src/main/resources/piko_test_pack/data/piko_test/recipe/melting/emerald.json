@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "item": "minecraft:emerald"
+  },
+  "result": {
+    "amount": 144,
+    "id": "piko_test:test_metal"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/storage_controller_screen",
+  "textures": {
+    "front": "piko:block/storage_controller_front_on"
+  }
+}

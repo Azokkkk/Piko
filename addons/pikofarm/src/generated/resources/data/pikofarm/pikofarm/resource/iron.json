@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "tag": "c:ingots/iron"
+    },
+    {
+      "tag": "c:ores/iron"
+    },
+    {
+      "tag": "c:raw_materials/iron"
+    },
+    {
+      "tag": "c:dusts/iron"
+    }
+  ],
+  "product": {
+    "tag": "c:ingots/iron"
+  },
+  "rank": 1,
+  "stability": 95
+}

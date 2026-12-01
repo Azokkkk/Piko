@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "piko:infinite_range_card"
+    },
+    {
+      "item": "piko:guardian_core"
+    },
+    {
+      "tag": "c:ingots/celestium"
+    },
+    {
+      "tag": "c:ingots/celestium"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:interdimensional_range_card"
+  }
+}

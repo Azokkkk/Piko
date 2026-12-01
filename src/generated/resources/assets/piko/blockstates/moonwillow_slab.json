@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "piko:block/moonwillow_slab"
+    },
+    "type=double": {
+      "model": "piko:block/moonwillow_planks"
+    },
+    "type=top": {
+      "model": "piko:block/moonwillow_slab_top"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "C": {
+      "item": "piko:copper_coil"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    },
+    "T": {
+      "item": "piko:thermal_circuit"
+    }
+  },
+  "pattern": [
+    "NAN",
+    "CMC",
+    "NTN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:transmuter"
+  }
+}

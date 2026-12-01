@@ -1,0 +1,12 @@
+{
+  "type": "pikofarm:dna_fusion",
+  "inputs": [
+    {
+      "resource": "pikofarm:orichalcum"
+    },
+    {
+      "resource": "pikofarm:astralite"
+    }
+  ],
+  "result": "pikofarm:astralium"
+}

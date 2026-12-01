@@ -1,0 +1,27 @@
+{
+  "parent": "piko:autocraft_launch",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.autocraft_cluster.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "piko:crafting_core"
+    },
+    "title": {
+      "translate": "advancements.piko.autocraft_cluster.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

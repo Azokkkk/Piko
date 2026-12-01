@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "G": {
+      "item": "pikofarm:containment_glass"
+    },
+    "K": {
+      "tag": "c:ingots/copper"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    }
+  },
+  "pattern": [
+    "KAK",
+    "GMG",
+    "K K"
+  ],
+  "result": {
+    "count": 1,
+    "id": "pikofarm:fusion_chamber"
+  }
+}

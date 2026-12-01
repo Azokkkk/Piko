@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "piko:steel_ingot"
+    },
+    "T": {
+      "item": "piko:copper_fluid_pipe"
+    }
+  },
+  "pattern": [
+    "TTT",
+    "TMT",
+    "TTT"
+  ],
+  "result": {
+    "count": 8,
+    "id": "piko:steel_fluid_pipe"
+  }
+}

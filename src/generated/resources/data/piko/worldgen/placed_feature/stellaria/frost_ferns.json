@@ -1,0 +1,12 @@
+{
+  "feature": "piko:frost_ferns",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 1
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "B": {
+      "item": "piko:forge_bricks"
+    },
+    "C": {
+      "item": "piko:stellar_core"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    },
+    "T": {
+      "item": "piko:thermal_circuit"
+    }
+  },
+  "pattern": [
+    "NCN",
+    "TMT",
+    "BBB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:infusion_altar"
+  }
+}

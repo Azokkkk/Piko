@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:elite_circuit"
+    },
+    "E": {
+      "item": "piko:energy_cell"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "item": "minecraft:ender_pearl"
+    },
+    "S": {
+      "tag": "c:ingots/stellar_steel"
+    }
+  },
+  "pattern": [
+    "SPS",
+    "CMC",
+    "SES"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:teleporter"
+  }
+}

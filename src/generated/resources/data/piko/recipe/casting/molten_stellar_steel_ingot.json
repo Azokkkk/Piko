@@ -1,0 +1,14 @@
+{
+  "type": "piko:casting",
+  "fluid": {
+    "amount": 144,
+    "id": "piko:molten_stellar_steel"
+  },
+  "mold": {
+    "item": "piko:ingot_mold"
+  },
+  "result": {
+    "count": 1,
+    "id": "piko:stellar_steel_ingot"
+  }
+}

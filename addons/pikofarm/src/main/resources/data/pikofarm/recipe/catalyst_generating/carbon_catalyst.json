@@ -1,0 +1,18 @@
+{
+  "type": "pikofarm:catalyst_generating",
+  "ingredients": [
+    {
+      "item": "pikofarm:raw_matter",
+      "count": 2
+    },
+    {
+      "item": "pikofarm:carbon_dust",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pikofarm:carbon_catalyst",
+    "count": 1
+  },
+  "time": 200
+}

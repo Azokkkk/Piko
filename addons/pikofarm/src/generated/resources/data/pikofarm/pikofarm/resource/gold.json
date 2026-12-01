@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "tag": "c:ingots/gold"
+    },
+    {
+      "tag": "c:ores/gold"
+    },
+    {
+      "tag": "c:raw_materials/gold"
+    },
+    {
+      "tag": "c:dusts/gold"
+    }
+  ],
+  "product": {
+    "tag": "c:ingots/gold"
+  },
+  "rank": 1,
+  "stability": 90
+}

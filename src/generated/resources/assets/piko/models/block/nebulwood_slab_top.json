@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "piko:block/nebulwood_planks",
+    "side": "piko:block/nebulwood_planks",
+    "top": "piko:block/nebulwood_planks"
+  }
+}

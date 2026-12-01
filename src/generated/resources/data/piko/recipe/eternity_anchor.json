@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:eternity_cog"
+    },
+    {
+      "item": "piko:eternity_cog"
+    },
+    {
+      "item": "piko:eternity_cog"
+    },
+    {
+      "item": "piko:eternity_cog"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "minecraft:anvil"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:eternity_anchor"
+  }
+}

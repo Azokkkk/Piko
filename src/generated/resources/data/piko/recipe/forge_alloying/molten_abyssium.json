@@ -1,0 +1,19 @@
+{
+  "type": "piko:forge_alloying",
+  "celsius": 3400,
+  "inputs": [
+    {
+      "amount": 3,
+      "id": "piko:molten_abyssite"
+    },
+    {
+      "amount": 1,
+      "id": "piko:leviathan_essence"
+    }
+  ],
+  "plasma": 20,
+  "result": {
+    "amount": 4,
+    "id": "piko:molten_abyssium"
+  }
+}

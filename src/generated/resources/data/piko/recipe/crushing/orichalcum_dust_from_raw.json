@@ -1,0 +1,13 @@
+{
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 3,
+      "tag": "c:raw_materials/orichalcum"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "piko:orichalcum_dust"
+  }
+}

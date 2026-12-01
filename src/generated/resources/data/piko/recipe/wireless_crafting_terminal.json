@@ -1,0 +1,19 @@
+{
+  "type": "piko:wireless_upgrade",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "piko:wireless_terminal"
+    },
+    {
+      "item": "minecraft:crafting_table"
+    },
+    {
+      "item": "piko:advanced_circuit"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:wireless_crafting_terminal"
+  }
+}

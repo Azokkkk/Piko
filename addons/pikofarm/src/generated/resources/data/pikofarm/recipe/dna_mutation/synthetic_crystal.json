@@ -1,0 +1,18 @@
+{
+  "type": "pikofarm:dna_mutation",
+  "catalyst": "pikofarm:crystal_catalyst",
+  "chance": 0.5,
+  "energy": 8000,
+  "inputs": [
+    {
+      "resource": "pikofarm:quartz"
+    },
+    {
+      "resource": "pikofarm:amethyst"
+    },
+    {
+      "resource": "pikofarm:diamond"
+    }
+  ],
+  "result": "pikofarm:synthetic_crystal"
+}

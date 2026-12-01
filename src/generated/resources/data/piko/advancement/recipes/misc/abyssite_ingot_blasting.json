@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_abyssite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:raw_abyssite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:abyssite_ingot_blasting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_abyssite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:abyssite_ingot_blasting"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "create"
+      }
+    }
+  ],
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "minecraft:ink_sac"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:black_dye"
+  }
+}

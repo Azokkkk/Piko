@@ -1,0 +1,21 @@
+{
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 2,
+      "tag": "c:ingots/steel"
+    },
+    {
+      "count": 1,
+      "item": "piko:copper_coil"
+    },
+    {
+      "count": 2,
+      "tag": "c:dusts/redstone"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:energy_cell"
+  }
+}

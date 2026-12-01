@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "E": {
+      "item": "piko:energy_cell"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    },
+    "S": {
+      "item": "piko:solar_panel"
+    }
+  },
+  "pattern": [
+    "SAS",
+    "NEN",
+    "SAS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:advanced_solar_panel"
+  }
+}

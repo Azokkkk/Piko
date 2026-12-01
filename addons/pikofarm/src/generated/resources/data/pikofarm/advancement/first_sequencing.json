@@ -1,0 +1,26 @@
+{
+  "parent": "pikofarm:rank_two",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.first_sequencing.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:sequencer"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.first_sequencing.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

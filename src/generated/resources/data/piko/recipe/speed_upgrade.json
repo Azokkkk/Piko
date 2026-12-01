@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "S": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "pattern": [
+    " S ",
+    "RAR",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:speed_upgrade"
+  }
+}

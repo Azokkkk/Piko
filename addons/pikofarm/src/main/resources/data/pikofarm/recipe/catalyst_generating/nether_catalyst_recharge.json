@@ -1,0 +1,22 @@
+{
+  "type": "pikofarm:catalyst_generating",
+  "ingredients": [
+    {
+      "item": "pikofarm:nether_catalyst",
+      "count": 1
+    },
+    {
+      "item": "pikofarm:raw_matter",
+      "count": 1
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pikofarm:nether_catalyst",
+    "count": 1
+  },
+  "time": 200
+}

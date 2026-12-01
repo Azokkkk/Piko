@@ -1,0 +1,22 @@
+{
+  "inputs": [
+    {
+      "tag": "c:ingots/stellarite"
+    },
+    {
+      "tag": "c:ores/stellarite"
+    },
+    {
+      "tag": "c:raw_materials/stellarite"
+    },
+    {
+      "tag": "c:dusts/stellarite"
+    }
+  ],
+  "matter": 4,
+  "product": {
+    "tag": "c:ingots/stellarite"
+  },
+  "rank": 2,
+  "stability": 78
+}

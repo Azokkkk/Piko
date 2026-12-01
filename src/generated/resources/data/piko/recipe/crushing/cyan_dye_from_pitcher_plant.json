@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "minecraft:pitcher_plant"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:cyan_dye"
+  }
+}

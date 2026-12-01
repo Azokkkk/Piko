@@ -1,0 +1,11 @@
+{
+  "type": "piko:distilling",
+  "input": {
+    "item": "piko:nebula_crystal"
+  },
+  "result": {
+    "amount": 500,
+    "id": "piko:nebula_gas"
+  },
+  "water": 250
+}

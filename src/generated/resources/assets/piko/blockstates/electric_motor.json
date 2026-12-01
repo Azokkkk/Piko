@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "piko:block/electric_motor",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "piko:block/electric_motor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "piko:block/electric_motor"
+    },
+    "facing=south": {
+      "model": "piko:block/electric_motor",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "piko:block/electric_motor",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "piko:block/electric_motor",
+      "y": 270
+    }
+  }
+}

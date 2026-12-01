@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:storage_blocks/iron"
+  },
+  "result": {
+    "amount": 1296,
+    "id": "piko:molten_iron"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "pikofarm:catalyst_generating",
+  "ingredients": [
+    {
+      "item": "pikofarm:stellar_catalyst",
+      "count": 1
+    },
+    {
+      "item": "pikofarm:raw_matter",
+      "count": 1
+    },
+    {
+      "item": "piko:astralite_shard",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pikofarm:stellar_catalyst",
+    "count": 1
+  },
+  "time": 200
+}

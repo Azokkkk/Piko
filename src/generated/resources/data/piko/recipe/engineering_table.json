@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "piko:basic_circuit"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "T": {
+      "item": "minecraft:crafting_table"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "PTP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:engineering_table"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "piko:block/decor/telescope",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "piko:block/decor/telescope"
+    },
+    "facing=south": {
+      "model": "piko:block/decor/telescope",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "piko:block/decor/telescope",
+      "y": 270
+    }
+  }
+}

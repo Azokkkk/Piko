@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_moonwillow_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:moonwillow_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:moonwillow_stairs"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_moonwillow_planks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:moonwillow_stairs"
+    ]
+  }
+}

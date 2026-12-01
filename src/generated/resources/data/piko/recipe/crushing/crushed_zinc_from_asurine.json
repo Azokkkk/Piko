@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 3,
+      "tag": "create:stone_types/asurine"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:crushed_raw_zinc"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "piko:block/engineering_table"
+    }
+  }
+}

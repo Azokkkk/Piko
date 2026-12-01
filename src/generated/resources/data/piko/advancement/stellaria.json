@@ -1,0 +1,30 @@
+{
+  "parent": "piko:stellar_portal",
+  "criteria": {
+    "done": {
+      "conditions": {
+        "to": "piko:stellaria"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.stellaria.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "piko:stellar_grass"
+    },
+    "title": {
+      "translate": "advancements.piko.stellaria.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sunpetal": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:sunpetal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:orange_dye_from_sunpetal"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sunpetal"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:orange_dye_from_sunpetal"
+    ]
+  }
+}

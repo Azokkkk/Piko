@@ -1,0 +1,10 @@
+{
+  "catalyst": "pikofarm:quantum_catalyst",
+  "inputs": [],
+  "matter": 16,
+  "product": {
+    "item": "pikofarm:pikoium_ingot"
+  },
+  "rank": 4,
+  "stability": 25
+}

@@ -1,0 +1,14 @@
+{
+  "alloy": true,
+  "inputs": [
+    {
+      "tag": "c:ingots/stellar_steel"
+    }
+  ],
+  "matter": 4,
+  "product": {
+    "tag": "c:ingots/stellar_steel"
+  },
+  "rank": 2,
+  "stability": 72
+}

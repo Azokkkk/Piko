@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:anvil"
+    },
+    "C": {
+      "item": "piko:advanced_circuit"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "S": {
+      "item": "minecraft:smithing_table"
+    }
+  },
+  "pattern": [
+    "PSP",
+    "CMC",
+    "PAP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:modification_station"
+  }
+}

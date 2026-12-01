@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cloudfish": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:cloudfish"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:cooked_cloudfish_from_campfire_cooking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_cloudfish"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:cooked_cloudfish_from_campfire_cooking"
+    ]
+  }
+}

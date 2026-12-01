@@ -1,0 +1,6 @@
+{
+  "parent": "pikofarm:block/m3d/piko_fabricator_screen",
+  "textures": {
+    "front": "pikofarm:block/piko_fabricator_front_on"
+  }
+}

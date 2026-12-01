@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:cosmic_circuit"
+    },
+    "C": {
+      "item": "piko:reactor_casing"
+    },
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    }
+  },
+  "pattern": [
+    "CAC",
+    "EME",
+    "CAC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:reactor_controller"
+  }
+}

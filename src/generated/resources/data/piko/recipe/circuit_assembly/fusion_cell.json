@@ -1,0 +1,21 @@
+{
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 4,
+      "tag": "c:dusts/stellarite"
+    },
+    {
+      "count": 2,
+      "tag": "c:gems/nebula"
+    },
+    {
+      "count": 4,
+      "tag": "c:dusts/glowstone"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "piko:fusion_cell"
+  }
+}

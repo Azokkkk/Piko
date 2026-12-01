@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:ingots/aurorite"
+  },
+  "result": {
+    "amount": 144,
+    "id": "piko:molten_aurorite"
+  }
+}

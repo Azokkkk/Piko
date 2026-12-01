@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "piko:block/forge_drain_front_closed",
+    "side": "piko:block/forge_bricks",
+    "top": "piko:block/forge_bricks"
+  }
+}

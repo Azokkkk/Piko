@@ -1,0 +1,754 @@
+{
+  "nova_equip": {
+    "subtitle": "subtitles.piko.nova_equip",
+    "sounds": [
+      {
+        "name": "piko:nova_equip"
+      }
+    ]
+  },
+  "module_install": {
+    "subtitle": "subtitles.piko.module_install",
+    "sounds": [
+      {
+        "name": "piko:module_install"
+      }
+    ]
+  },
+  "module_toggle": {
+    "subtitle": "subtitles.piko.module_toggle",
+    "sounds": [
+      {
+        "name": "piko:module_toggle"
+      }
+    ]
+  },
+  "ore_scan": {
+    "subtitle": "subtitles.piko.ore_scan",
+    "sounds": [
+      {
+        "name": "piko:ore_scan"
+      }
+    ]
+  },
+  "shield_hit": {
+    "subtitle": "subtitles.piko.shield_hit",
+    "sounds": [
+      {
+        "name": "piko:shield_hit"
+      }
+    ]
+  },
+  "machine_hum": {
+    "subtitle": "subtitles.piko.machine_hum",
+    "sounds": [
+      {
+        "name": "piko:machine_hum"
+      }
+    ]
+  },
+  "generator_burn": {
+    "subtitle": "subtitles.piko.generator_burn",
+    "sounds": [
+      {
+        "name": "piko:generator_burn"
+      }
+    ]
+  },
+  "reactor_hum": {
+    "subtitle": "subtitles.piko.reactor_hum",
+    "sounds": [
+      {
+        "name": "piko:reactor_hum"
+      }
+    ]
+  },
+  "whale_song": {
+    "subtitle": "subtitles.piko.whale_song",
+    "sounds": [
+      {
+        "name": "piko:stellaria/whale_song_1",
+        "attenuation_distance": 64
+      },
+      {
+        "name": "piko:stellaria/whale_song_2",
+        "attenuation_distance": 64
+      },
+      {
+        "name": "piko:stellaria/whale_song_3",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "jellyfish_chime": {
+    "subtitle": "subtitles.piko.jellyfish_chime",
+    "sounds": [
+      {
+        "name": "piko:stellaria/jellyfish_chime_1"
+      },
+      {
+        "name": "piko:stellaria/jellyfish_chime_2"
+      }
+    ]
+  },
+  "sentinel_hum": {
+    "subtitle": "subtitles.piko.sentinel_hum",
+    "sounds": [
+      {
+        "name": "piko:stellaria/sentinel_hum"
+      }
+    ]
+  },
+  "sentinel_shoot": {
+    "subtitle": "subtitles.piko.sentinel_shoot",
+    "sounds": [
+      {
+        "name": "piko:stellaria/sentinel_shoot"
+      }
+    ]
+  },
+  "sentinel_hurt": {
+    "subtitle": "subtitles.piko.sentinel_hurt",
+    "sounds": [
+      {
+        "name": "piko:stellaria/sentinel_hurt"
+      }
+    ]
+  },
+  "sentinel_death": {
+    "subtitle": "subtitles.piko.sentinel_death",
+    "sounds": [
+      {
+        "name": "piko:stellaria/sentinel_death"
+      }
+    ]
+  },
+  "guardian_awaken": {
+    "subtitle": "subtitles.piko.guardian_awaken",
+    "sounds": [
+      {
+        "name": "piko:stellaria/guardian_awaken",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "guardian_shoot": {
+    "subtitle": "subtitles.piko.guardian_shoot",
+    "sounds": [
+      {
+        "name": "piko:stellaria/guardian_shoot",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "guardian_hurt": {
+    "subtitle": "subtitles.piko.guardian_hurt",
+    "sounds": [
+      {
+        "name": "piko:stellaria/guardian_hurt",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "guardian_death": {
+    "subtitle": "subtitles.piko.guardian_death",
+    "sounds": [
+      {
+        "name": "piko:stellaria/guardian_death",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "star_bolt_hit": {
+    "subtitle": "subtitles.piko.star_bolt_hit",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_bolt_hit"
+      }
+    ]
+  },
+  "portal_ambient": {
+    "subtitle": "subtitles.piko.portal_ambient",
+    "sounds": [
+      {
+        "name": "piko:stellaria/portal_ambient"
+      }
+    ]
+  },
+  "portal_travel": {
+    "subtitle": "subtitles.piko.portal_travel",
+    "sounds": [
+      {
+        "name": "piko:stellaria/portal_travel"
+      }
+    ]
+  },
+  "portal_open": {
+    "subtitle": "subtitles.piko.portal_open",
+    "sounds": [
+      {
+        "name": "piko:stellaria/portal_open",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teleport": {
+    "subtitle": "subtitles.piko.teleport",
+    "sounds": [
+      {
+        "name": "piko:stellaria/teleport"
+      }
+    ]
+  },
+  "sanctuary_unlock": {
+    "subtitle": "subtitles.piko.sanctuary_unlock",
+    "sounds": [
+      {
+        "name": "piko:stellaria/sanctuary_unlock",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "stars_rescue": {
+    "subtitle": "subtitles.piko.stars_rescue",
+    "sounds": [
+      {
+        "name": "piko:stellaria/stars_rescue"
+      }
+    ]
+  },
+  "stellaria_ambient": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/stellaria_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "stellaria_twinkle": {
+    "subtitle": "subtitles.piko.stellaria_twinkle",
+    "sounds": [
+      {
+        "name": "piko:stellaria/stellaria_twinkle_1"
+      },
+      {
+        "name": "piko:stellaria/stellaria_twinkle_2"
+      },
+      {
+        "name": "piko:stellaria/stellaria_twinkle_3"
+      }
+    ]
+  },
+  "music_stellaria": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_stellaria_1",
+        "stream": true
+      },
+      {
+        "name": "piko:stellaria/music_stellaria_2",
+        "stream": true
+      }
+    ]
+  },
+  "music_lunar_gardens": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_lunar_gardens",
+        "stream": true,
+        "weight": 13
+      },
+      {
+        "name": "minecraft:music.overworld.cherry_grove",
+        "type": "event"
+      }
+    ]
+  },
+  "music_nebula_woods": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_nebula_woods",
+        "stream": true,
+        "weight": 20
+      },
+      {
+        "name": "minecraft:music.overworld.forest",
+        "type": "event"
+      }
+    ]
+  },
+  "music_sunfruit_orchards": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_sunfruit_orchards",
+        "stream": true,
+        "weight": 7
+      },
+      {
+        "name": "minecraft:music.overworld.meadow",
+        "type": "event"
+      }
+    ]
+  },
+  "music_sky_reefs": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_sky_reefs",
+        "stream": true,
+        "weight": 25
+      },
+      {
+        "name": "minecraft:music.overworld.lush_caves",
+        "type": "event"
+      }
+    ]
+  },
+  "music_void_thicket": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_void_thicket",
+        "stream": true,
+        "weight": 2
+      },
+      {
+        "name": "minecraft:music.overworld.deep_dark",
+        "type": "event"
+      }
+    ]
+  },
+  "music_starfrost_wastes": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_starfrost_wastes",
+        "stream": true,
+        "weight": 9
+      },
+      {
+        "name": "minecraft:music.overworld.frozen_peaks",
+        "type": "event"
+      }
+    ]
+  },
+  "music_ashen_heath": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_ashen_heath",
+        "stream": true,
+        "weight": 14
+      },
+      {
+        "name": "minecraft:music.overworld.badlands",
+        "type": "event"
+      }
+    ]
+  },
+  "archon_awaken": {
+    "subtitle": "subtitles.piko.archon_awaken",
+    "sounds": [
+      {
+        "name": "piko:stellaria/archon_awaken",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "archon_ambient": {
+    "subtitle": "subtitles.piko.archon_ambient",
+    "sounds": [
+      {
+        "name": "piko:stellaria/archon_ambient",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "archon_lance": {
+    "subtitle": "subtitles.piko.archon_lance",
+    "sounds": [
+      {
+        "name": "piko:stellaria/archon_lance",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "archon_orb": {
+    "subtitle": "subtitles.piko.archon_orb",
+    "sounds": [
+      {
+        "name": "piko:stellaria/archon_orb",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "archon_shield": {
+    "subtitle": "subtitles.piko.archon_shield",
+    "sounds": [
+      {
+        "name": "piko:stellaria/archon_shield",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "archon_teleport": {
+    "subtitle": "subtitles.piko.archon_teleport",
+    "sounds": [
+      {
+        "name": "piko:stellaria/archon_teleport",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "archon_hurt": {
+    "subtitle": "subtitles.piko.archon_hurt",
+    "sounds": [
+      {
+        "name": "piko:stellaria/archon_hurt",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "archon_death": {
+    "subtitle": "subtitles.piko.archon_death",
+    "sounds": [
+      {
+        "name": "piko:stellaria/archon_death",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "music_archon": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_archon",
+        "stream": true
+      }
+    ]
+  },
+  "leviathan_roar": {
+    "subtitle": "subtitles.piko.leviathan_roar",
+    "sounds": [
+      {
+        "name": "piko:stellaria/leviathan_roar",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "leviathan_ambient": {
+    "subtitle": "subtitles.piko.leviathan_ambient",
+    "sounds": [
+      {
+        "name": "piko:stellaria/leviathan_ambient",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "leviathan_dive": {
+    "subtitle": "subtitles.piko.leviathan_dive",
+    "sounds": [
+      {
+        "name": "piko:stellaria/leviathan_dive",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "leviathan_bite": {
+    "subtitle": "subtitles.piko.leviathan_bite",
+    "sounds": [
+      {
+        "name": "piko:stellaria/leviathan_bite",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "leviathan_breath": {
+    "subtitle": "subtitles.piko.leviathan_breath",
+    "sounds": [
+      {
+        "name": "piko:stellaria/leviathan_breath",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "leviathan_whirlpool": {
+    "subtitle": "subtitles.piko.leviathan_whirlpool",
+    "sounds": [
+      {
+        "name": "piko:stellaria/leviathan_whirlpool",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "leviathan_crystal": {
+    "subtitle": "subtitles.piko.leviathan_crystal",
+    "sounds": [
+      {
+        "name": "piko:stellaria/leviathan_crystal",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "leviathan_hurt": {
+    "subtitle": "subtitles.piko.leviathan_hurt",
+    "sounds": [
+      {
+        "name": "piko:stellaria/leviathan_hurt",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "leviathan_death": {
+    "subtitle": "subtitles.piko.leviathan_death",
+    "sounds": [
+      {
+        "name": "piko:stellaria/leviathan_death",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_leviathan": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_leviathan",
+        "stream": true
+      }
+    ]
+  },
+  "star_eruption": {
+    "subtitle": "subtitles.piko.star_eruption",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_eruption",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_plasma": {
+    "subtitle": "subtitles.piko.star_plasma",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_plasma",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_dwarfs": {
+    "subtitle": "subtitles.piko.star_dwarfs",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_dwarfs",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_gravity": {
+    "subtitle": "subtitles.piko.star_gravity",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_gravity",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_charge": {
+    "subtitle": "subtitles.piko.star_charge",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_charge",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_blast": {
+    "subtitle": "subtitles.piko.star_blast",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_blast",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_ignite": {
+    "subtitle": "subtitles.piko.star_ignite",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_ignite",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_death": {
+    "subtitle": "subtitles.piko.star_death",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_death",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_dying_star": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_dying_star",
+        "stream": true
+      }
+    ]
+  },
+  "chronarch_tick": {
+    "subtitle": "subtitles.piko.chronarch_tick",
+    "sounds": [
+      {
+        "name": "piko:stellaria/chronarch_tick",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "chronarch_bell": {
+    "subtitle": "subtitles.piko.chronarch_bell",
+    "sounds": [
+      {
+        "name": "piko:stellaria/chronarch_bell",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "chronarch_stasis": {
+    "subtitle": "subtitles.piko.chronarch_stasis",
+    "sounds": [
+      {
+        "name": "piko:stellaria/chronarch_stasis",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "chronarch_echo": {
+    "subtitle": "subtitles.piko.chronarch_echo",
+    "sounds": [
+      {
+        "name": "piko:stellaria/chronarch_echo",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "chronarch_rewind": {
+    "subtitle": "subtitles.piko.chronarch_rewind",
+    "sounds": [
+      {
+        "name": "piko:stellaria/chronarch_rewind",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "chronarch_derail": {
+    "subtitle": "subtitles.piko.chronarch_derail",
+    "sounds": [
+      {
+        "name": "piko:stellaria/chronarch_derail",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "chronarch_midnight": {
+    "subtitle": "subtitles.piko.chronarch_midnight",
+    "sounds": [
+      {
+        "name": "piko:stellaria/chronarch_midnight",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "chronarch_death": {
+    "subtitle": "subtitles.piko.chronarch_death",
+    "sounds": [
+      {
+        "name": "piko:stellaria/chronarch_death",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_chronarch": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_chronarch",
+        "stream": true
+      }
+    ]
+  },
+  "star_devourer_suction": {
+    "subtitle": "subtitles.piko.star_devourer_suction",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_devourer_suction",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_devourer_beam": {
+    "subtitle": "subtitles.piko.star_devourer_beam",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_devourer_beam",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_devourer_memory": {
+    "subtitle": "subtitles.piko.star_devourer_memory",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_devourer_memory",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_devourer_eater": {
+    "subtitle": "subtitles.piko.star_devourer_eater",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_devourer_eater",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_devourer_singularity": {
+    "subtitle": "subtitles.piko.star_devourer_singularity",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_devourer_singularity",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_devourer_erode": {
+    "subtitle": "subtitles.piko.star_devourer_erode",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_devourer_erode",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_devourer_exhaust": {
+    "subtitle": "subtitles.piko.star_devourer_exhaust",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_devourer_exhaust",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "star_devourer_death": {
+    "subtitle": "subtitles.piko.star_devourer_death",
+    "sounds": [
+      {
+        "name": "piko:stellaria/star_devourer_death",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "music_star_devourer": {
+    "sounds": [
+      {
+        "name": "piko:stellaria/music_star_devourer",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/electrolyzer_screen",
+  "textures": {
+    "front": "piko:block/electrolyzer_front_on"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "piko:aurorium",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.void_leviathan.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "piko:void_heart"
+    },
+    "title": {
+      "translate": "advancements.piko.void_leviathan.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "C": {
+      "tag": "c:chests/wooden"
+    },
+    "E": {
+      "item": "piko:exporter"
+    },
+    "I": {
+      "item": "piko:importer"
+    }
+  },
+  "pattern": [
+    "ACA",
+    "I E"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:inventory_interface"
+  }
+}

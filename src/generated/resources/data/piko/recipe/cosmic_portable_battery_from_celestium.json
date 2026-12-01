@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "piko:advanced_portable_battery"
+    },
+    "C": {
+      "tag": "c:ingots/celestium"
+    },
+    "S": {
+      "item": "piko:celestial_shard"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "CBC",
+    "SCS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:cosmic_portable_battery"
+  }
+}

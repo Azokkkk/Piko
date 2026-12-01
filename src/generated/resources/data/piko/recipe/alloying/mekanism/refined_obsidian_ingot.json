@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "piko:alloying",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:dusts/refined_obsidian"
+    },
+    {
+      "count": 1,
+      "tag": "c:ingots/osmium"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:ingot_refined_obsidian"
+  }
+}

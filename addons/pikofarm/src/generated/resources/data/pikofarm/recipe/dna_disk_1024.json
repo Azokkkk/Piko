@@ -1,0 +1,25 @@
+{
+  "type": "pikofarm:dna_disk_upgrade",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "pikofarm:dna_disk_256"
+    },
+    {
+      "item": "piko:basic_circuit"
+    },
+    {
+      "item": "piko:basic_circuit"
+    },
+    {
+      "item": "piko:basic_circuit"
+    },
+    {
+      "item": "piko:basic_circuit"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "pikofarm:dna_disk_1024"
+  }
+}

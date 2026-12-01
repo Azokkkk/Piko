@@ -1,0 +1,27 @@
+{
+  "parent": "piko:chronarch",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.star_devourer.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "piko:star_devourer_trophy"
+    },
+    "title": {
+      "translate": "advancements.piko.star_devourer.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

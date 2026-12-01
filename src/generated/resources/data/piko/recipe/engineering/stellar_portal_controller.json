@@ -1,0 +1,32 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "A": {
+      "tag": "c:ingots/astralium"
+    },
+    "C": {
+      "item": "piko:cosmic_circuit"
+    },
+    "E": {
+      "item": "piko:energy_cell"
+    },
+    "F": {
+      "item": "piko:stellar_portal_frame"
+    },
+    "N": {
+      "tag": "c:ingots/nebulite"
+    },
+    "S": {
+      "item": "piko:stellar_core"
+    }
+  },
+  "pattern": [
+    "NCN",
+    "ASA",
+    "FEF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:stellar_portal_controller"
+  }
+}

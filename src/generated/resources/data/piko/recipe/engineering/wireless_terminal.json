@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:energy_cell"
+    },
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "T": {
+      "item": "piko:terminal"
+    }
+  },
+  "pattern": [
+    "NTN",
+    "PEP",
+    "PCP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:wireless_terminal"
+  }
+}

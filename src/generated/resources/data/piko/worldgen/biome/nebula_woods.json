@@ -1,0 +1,97 @@
+{
+  "carvers": {},
+  "downfall": 0.0,
+  "effects": {
+    "additions_sound": {
+      "sound": "piko:stellaria_twinkle",
+      "tick_chance": 0.004
+    },
+    "ambient_sound": "piko:stellaria_ambient",
+    "fog_color": 15771864,
+    "music": {
+      "max_delay": 7200,
+      "min_delay": 2400,
+      "replace_current_music": false,
+      "sound": "piko:music_nebula_woods"
+    },
+    "particle": {
+      "options": {
+        "type": "piko:stardust"
+      },
+      "probability": 0.004
+    },
+    "sky_color": 9064392,
+    "water_color": 8382719,
+    "water_fog_color": 4926090
+  },
+  "features": [
+    [
+      "piko:stellaria/asteroids"
+    ],
+    [],
+    [],
+    [],
+    [
+      "piko:stellaria/observatory",
+      "piko:stellaria/starship_wreck",
+      "piko:stellaria/merchant_outpost"
+    ],
+    [],
+    [
+      "piko:stellaria/celestium_ore",
+      "piko:stellaria/aurorite_ore",
+      "piko:stellaria/abyssite_ore"
+    ],
+    [],
+    [],
+    [
+      "piko:stellaria/meadow_flowers",
+      "piko:stellaria/meadow_star_grass",
+      "piko:stellaria/meadow_moon_blooms",
+      "piko:stellaria/scattered_crystals",
+      "piko:stellaria/island_undersides",
+      "piko:stellaria/nebulwood_trees",
+      "piko:stellaria/nebula_ferns"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [
+      {
+        "type": "piko:star_jellyfish",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 12
+      }
+    ],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "piko:moon_rabbit",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 10
+      },
+      {
+        "type": "piko:comet_cow",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 8
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "piko:meteorite",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.8
+}

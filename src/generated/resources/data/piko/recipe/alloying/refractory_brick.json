@@ -1,0 +1,17 @@
+{
+  "type": "piko:alloying",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "piko:refractory_dust"
+    },
+    {
+      "count": 1,
+      "item": "minecraft:clay_ball"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "id": "piko:refractory_brick"
+  }
+}

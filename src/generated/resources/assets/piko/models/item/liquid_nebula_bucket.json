@@ -1,0 +1,5 @@
+{
+  "parent": "neoforge:item/bucket",
+  "fluid": "piko:liquid_nebula",
+  "loader": "neoforge:fluid_container"
+}

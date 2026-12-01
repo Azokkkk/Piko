@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/stellar_portal_controller_screen",
+  "textures": {
+    "front": "piko:block/stellar_portal_controller_front_on"
+  }
+}

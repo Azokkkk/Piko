@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "piko:astral_stone"
+  },
+  "result": {
+    "count": 1,
+    "id": "piko:polished_astral_stone"
+  }
+}

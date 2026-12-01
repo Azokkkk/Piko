@@ -1,0 +1,21 @@
+{
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 2,
+      "item": "piko:basic_circuit"
+    },
+    {
+      "count": 1,
+      "tag": "c:gems/nebula"
+    },
+    {
+      "count": 1,
+      "tag": "c:ingots/stellarite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:advanced_circuit"
+  }
+}

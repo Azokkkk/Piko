@@ -1,0 +1,8 @@
+{
+  "parent": "piko:piko",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

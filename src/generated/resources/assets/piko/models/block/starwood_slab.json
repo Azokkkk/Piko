@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "piko:block/starwood_planks",
+    "side": "piko:block/starwood_planks",
+    "top": "piko:block/starwood_planks"
+  }
+}

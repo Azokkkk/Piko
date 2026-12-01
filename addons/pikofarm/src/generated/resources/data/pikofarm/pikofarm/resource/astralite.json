@@ -1,0 +1,17 @@
+{
+  "catalyst": "pikofarm:stellar_catalyst",
+  "inputs": [
+    {
+      "tag": "c:gems/astralite"
+    },
+    {
+      "tag": "c:ores/astralite"
+    }
+  ],
+  "matter": 8,
+  "product": {
+    "tag": "c:gems/astralite"
+  },
+  "rank": 3,
+  "stability": 50
+}

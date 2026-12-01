@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "piko:basic_circuit"
+    },
+    "C": {
+      "item": "piko:copper_coil"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "X": {
+      "item": "minecraft:blast_furnace"
+    }
+  },
+  "pattern": [
+    " X ",
+    "CMC",
+    "PBP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:alloy_smelter"
+  }
+}

@@ -1,0 +1,185 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev'
+}
+
+// PikoFarm compile contre l'API de Piko seule (fr.piko.api) ; ses lancements chargent Piko entier, depuis le projet racine.
+def pikoRoot = project(':')
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+sourceSets.main.resources {
+    srcDir('src/generated/resources')
+    exclude("**/*.bbmodel")
+    exclude("src/generated/**/.cache")
+}
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { name = 'Modrinth'; url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
+    exclusiveContent {
+        forRepository { maven { name = 'Create'; url = 'https://maven.createmod.net' } }
+        filter {
+            includeGroup 'dev.engine-room.flywheel'
+            includeGroup 'net.createmod.ponder'
+        }
+    }
+    exclusiveContent {
+        forRepository { maven { name = 'ModMaven'; url = 'https://modmaven.dev/' } }
+        filter { includeGroup 'mekanism' }
+    }
+}
+
+neoForge {
+    version = pikoRoot.neo_version
+
+    parchment {
+        mappingsVersion = pikoRoot.parchment_mappings_version
+        minecraftVersion = pikoRoot.parchment_minecraft_version
+    }
+
+    // Piko est compile contre un Minecraft modifie par son transformateur d'acces : les lancements de l'addon doivent l'avoir aussi
+    accessTransformers.from(pikoRoot.file('src/main/resources/META-INF/accesstransformer.cfg'))
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        gameTestServer {
+            type = "gameTestServer"
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        data {
+            data()
+            // --existing-mod piko : les modeles parents et la racine des progres viennent du jar de Piko
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(),
+                    '--existing', file('src/main/resources/').getAbsolutePath(), '--existing-mod', 'piko'
+        }
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        "piko" {
+            sourceSet(pikoRoot.sourceSets.main)
+            sourceSet(pikoRoot.sourceSets.api)
+        }
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+
+    unitTest {
+        enable()
+        testedMod = mods."${mod_id}"
+    }
+}
+
+configurations {
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+def withCreate = !project.hasProperty('piko.noCreate') || project.property('piko.noCreate') != 'true'
+def withMekanism = project.hasProperty('piko.mekanism') && project.property('piko.mekanism') == 'true'
+def withMystical = project.hasProperty('piko.mystical') && project.property('piko.mystical') == 'true'
+// Lancer avec -Ppiko.productivebees=true pour tester les rayons de Productive Bees ; l'addon ne compile pas contre lui
+def withProductiveBees = project.hasProperty('piko.productivebees') && project.property('piko.productivebees') == 'true'
+
+dependencies {
+    // l'API de Piko seule a la compilation : l'addon ne peut pas importer le reste de Piko
+    compileOnly pikoRoot.sourceSets.api.output
+    testCompileOnly pikoRoot.sourceSets.api.output
+    // Piko entier pour lancer le jeu (classes et ressources du projet racine)
+    localRuntime pikoRoot.sourceSets.main.output
+    localRuntime pikoRoot.sourceSets.api.output
+
+    // les tutos 3D : Ponder est embarque dans le jar de Piko, donc toujours la en jeu ; seulement a la compilation ici
+    compileOnly("net.createmod.ponder:ponder-neoforge:${pikoRoot.ponder_version}") { transitive = false }
+    // Ponder et Flywheel, embarques dans le jar de Piko, et ses mods facultatifs selon les memes proprietes
+    if (withCreate) {
+        localRuntime "maven.modrinth:create:${pikoRoot.create_version}"
+    } else {
+        localRuntime("dev.engine-room.flywheel:flywheel-neoforge-1.21.1:${pikoRoot.flywheel_version}") { transitive = false }
+        localRuntime("net.createmod.ponder:ponder-neoforge:${pikoRoot.ponder_version}") { transitive = false }
+    }
+    if (withMekanism) {
+        localRuntime "mekanism:Mekanism:${pikoRoot.mekanism_version}"
+    }
+    if (withMystical) {
+        localRuntime "maven.modrinth:mystical-agriculture:${pikoRoot.mystical_agriculture_version}"
+        localRuntime "maven.modrinth:cucumber:${pikoRoot.cucumber_version}"
+    }
+    if (withProductiveBees) {
+        localRuntime "maven.modrinth:productivebees:${productivebees_version}"
+    }
+
+    // Mystical Agriculture : son API des cultures (compat/mystical), a la compilation seulement ; le jeu la charge s'il est la
+    compileOnly "maven.modrinth:mystical-agriculture:${pikoRoot.mystical_agriculture_version}"
+    compileOnly "maven.modrinth:cucumber:${pikoRoot.cucumber_version}"
+
+    // JEI : la page de l'addon (compat/jei), facultative
+    compileOnly "maven.modrinth:jei:${pikoRoot.jei_version}"
+    localRuntime "maven.modrinth:jei:${pikoRoot.jei_version}"
+
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.3'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    testRuntimeOnly pikoRoot.sourceSets.main.output
+    testRuntimeOnly pikoRoot.sourceSets.api.output
+    testRuntimeOnly("dev.engine-room.flywheel:flywheel-neoforge-1.21.1:${pikoRoot.flywheel_version}") { transitive = false }
+    testRuntimeOnly("net.createmod.ponder:ponder-neoforge:${pikoRoot.ponder_version}") { transitive = false }
+}
+
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version_range: pikoRoot.minecraft_version_range,
+            neo_version            : pikoRoot.neo_version,
+            loader_version_range   : pikoRoot.loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_url                : mod_url,
+            mod_issues_url         : mod_issues_url,
+            piko_api_min           : piko_api_min,
+            piko_version           : pikoRoot.mod_version,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+// La version minimale de l'API, lue par le mod a son chargement
+tasks.named('processResources', ProcessResources).configure {
+    inputs.property 'piko_api_min', piko_api_min
+}
+
+tasks.named('test', Test).configure {
+    useJUnitPlatform()
+    // les tests qui lisent les sources ou les ressources generees recoivent leur dossier
+    systemProperty 'pikofarm.projectDir', project.projectDir.absolutePath
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

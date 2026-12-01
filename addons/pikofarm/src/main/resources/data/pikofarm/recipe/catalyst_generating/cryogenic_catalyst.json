@@ -1,0 +1,22 @@
+{
+  "type": "pikofarm:catalyst_generating",
+  "ingredients": [
+    {
+      "item": "pikofarm:raw_matter",
+      "count": 4
+    },
+    {
+      "item": "minecraft:packed_ice",
+      "count": 2
+    },
+    {
+      "item": "piko:coolant_bucket",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pikofarm:cryogenic_catalyst",
+    "count": 1
+  },
+  "time": 200
+}

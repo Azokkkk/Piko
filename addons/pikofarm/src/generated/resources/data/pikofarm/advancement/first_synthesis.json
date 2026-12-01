@@ -1,0 +1,27 @@
+{
+  "parent": "pikofarm:first_research",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.first_synthesis.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:synthesizer"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.first_synthesis.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

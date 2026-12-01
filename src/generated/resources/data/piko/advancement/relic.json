@@ -1,0 +1,65 @@
+{
+  "parent": "piko:dying_star",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "components": {
+              "piko:relic": "piko:nova"
+            },
+            "items": "piko:sword"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_1": {
+      "conditions": {
+        "items": [
+          {
+            "components": {
+              "piko:relic": "piko:afterstrike"
+            },
+            "items": "piko:sword"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_2": {
+      "conditions": {
+        "items": [
+          {
+            "components": {
+              "piko:relic": "piko:horizon"
+            },
+            "items": "piko:sword"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.relic.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "piko:nova_relic"
+    },
+    "title": {
+      "translate": "advancements.piko.relic.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0",
+      "item_1",
+      "item_2"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

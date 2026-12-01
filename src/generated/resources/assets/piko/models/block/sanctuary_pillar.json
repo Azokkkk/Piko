@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "piko:block/sanctuary_pillar_top",
+    "side": "piko:block/sanctuary_pillar_side"
+  }
+}

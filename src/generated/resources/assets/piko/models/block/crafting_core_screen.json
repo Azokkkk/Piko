@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/crafting_core_screen",
+  "textures": {
+    "front": "piko:block/crafting_core_front_on"
+  }
+}

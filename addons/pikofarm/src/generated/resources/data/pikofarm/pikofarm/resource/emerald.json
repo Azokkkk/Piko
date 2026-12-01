@@ -1,0 +1,18 @@
+{
+  "catalyst": "pikofarm:crystal_catalyst",
+  "inputs": [
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "tag": "c:ores/emerald"
+    }
+  ],
+  "matter": 4,
+  "product": {
+    "tag": "c:gems/emerald"
+  },
+  "rank": 2,
+  "required_module": "pikofarm:pressure",
+  "stability": 68
+}

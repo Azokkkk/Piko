@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "piko:purifying",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:ores/zinc"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "create:zinc_ingot"
+  }
+}

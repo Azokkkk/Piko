@@ -1,0 +1,14 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+rootProject.name = 'piko'
+
+// PikoFarm, l'addon de Piko : il ne compile que contre l'API de Piko (fr.piko.api)
+include 'addons:pikofarm'

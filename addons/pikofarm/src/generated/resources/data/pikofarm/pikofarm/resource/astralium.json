@@ -1,0 +1,15 @@
+{
+  "alloy": true,
+  "catalyst": "pikofarm:stellar_catalyst",
+  "inputs": [
+    {
+      "tag": "c:ingots/astralium"
+    }
+  ],
+  "matter": 8,
+  "product": {
+    "tag": "c:ingots/astralium"
+  },
+  "rank": 3,
+  "stability": 35
+}

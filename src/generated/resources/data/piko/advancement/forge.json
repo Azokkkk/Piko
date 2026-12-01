@@ -1,0 +1,34 @@
+{
+  "parent": "piko:engineer",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:forge_controller"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.forge.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:forge_controller"
+    },
+    "title": {
+      "translate": "advancements.piko.forge.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

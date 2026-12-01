@@ -1,0 +1,19 @@
+{
+  "type": "piko:wireless_card",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "piko:wireless_terminal"
+    },
+    {
+      "item": "piko:interdimensional_range_card"
+    }
+  ],
+  "result": {
+    "components": {
+      "piko:wireless_range_card": 2
+    },
+    "count": 1,
+    "id": "piko:wireless_terminal"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "tag": "c:ingots/zinc"
+    },
+    {
+      "tag": "c:ores/zinc"
+    },
+    {
+      "tag": "c:raw_materials/zinc"
+    },
+    {
+      "tag": "c:dusts/zinc"
+    }
+  ],
+  "product": {
+    "tag": "c:ingots/zinc"
+  },
+  "rank": 1,
+  "stability": 95
+}

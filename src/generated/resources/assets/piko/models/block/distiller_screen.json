@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/distiller_screen",
+  "textures": {
+    "front": "piko:block/distiller_front_on"
+  }
+}

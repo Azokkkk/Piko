@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "piko:block/chiseled_sanctuary_bricks"
+  }
+}

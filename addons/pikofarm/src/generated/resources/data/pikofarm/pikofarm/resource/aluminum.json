@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "tag": "c:ingots/aluminum"
+    },
+    {
+      "tag": "c:ores/aluminum"
+    },
+    {
+      "tag": "c:raw_materials/aluminum"
+    },
+    {
+      "tag": "c:dusts/aluminum"
+    }
+  ],
+  "product": {
+    "tag": "c:ingots/aluminum"
+  },
+  "rank": 1,
+  "stability": 95
+}

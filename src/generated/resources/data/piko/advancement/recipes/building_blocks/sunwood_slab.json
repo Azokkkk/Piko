@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sunwood_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:sunwood_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:sunwood_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sunwood_planks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:sunwood_slab"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "piko:deuterium_fusion_cell"
+    },
+    "P": {
+      "item": "pikofarm:pikoium_ingot"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PDP",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "pikofarm:pikoium_cell"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "B": {
+      "item": "piko:copper_coil"
+    },
+    "D": {
+      "item": "piko:data_cable"
+    },
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "NEN",
+    "BDB",
+    "PPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:wireless_access_point"
+  }
+}

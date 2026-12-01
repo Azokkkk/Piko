@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "piko:block/starwood_slab"
+    },
+    "type=double": {
+      "model": "piko:block/starwood_planks"
+    },
+    "type=top": {
+      "model": "piko:block/starwood_slab_top"
+    }
+  }
+}

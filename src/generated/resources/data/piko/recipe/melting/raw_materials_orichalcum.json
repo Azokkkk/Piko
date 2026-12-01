@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:raw_materials/orichalcum"
+  },
+  "result": {
+    "amount": 216,
+    "id": "piko:molten_orichalcum"
+  }
+}

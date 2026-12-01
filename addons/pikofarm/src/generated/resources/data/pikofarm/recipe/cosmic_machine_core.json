@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "piko:elite_circuit"
+    },
+    "I": {
+      "item": "piko:nebulite_ingot"
+    },
+    "K": {
+      "item": "pikofarm:steel_machine_core"
+    }
+  },
+  "pattern": [
+    "KIK",
+    "ICI",
+    "KIK"
+  ],
+  "result": {
+    "count": 4,
+    "id": "pikofarm:cosmic_machine_core"
+  }
+}

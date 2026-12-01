@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:void_scale"
+    },
+    {
+      "item": "piko:void_scale"
+    },
+    {
+      "item": "piko:void_scale"
+    },
+    {
+      "item": "piko:void_scale"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:void_veil"
+  }
+}

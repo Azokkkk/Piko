@@ -1,0 +1,5 @@
+{
+  "parent": "neoforge:item/bucket",
+  "fluid": "piko:archon_essence",
+  "loader": "neoforge:fluid_container"
+}

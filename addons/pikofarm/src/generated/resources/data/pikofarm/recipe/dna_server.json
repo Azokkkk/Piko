@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "piko:basic_circuit"
+    },
+    "H": {
+      "tag": "c:chests/wooden"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "IHI",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "pikofarm:dna_server"
+  }
+}

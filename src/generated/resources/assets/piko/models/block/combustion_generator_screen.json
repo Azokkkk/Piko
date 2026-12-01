@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/combustion_generator_screen",
+  "textures": {
+    "front": "piko:block/combustion_generator_front_on"
+  }
+}

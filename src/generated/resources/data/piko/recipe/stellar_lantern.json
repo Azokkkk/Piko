@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "C": {
+      "tag": "c:ingots/celestium"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "S": {
+      "item": "piko:celestial_shard"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "GCG",
+    "SGS"
+  ],
+  "result": {
+    "count": 4,
+    "id": "piko:stellar_lantern"
+  }
+}

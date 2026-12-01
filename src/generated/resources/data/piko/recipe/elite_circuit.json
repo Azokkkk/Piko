@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "P": {
+      "item": "piko:steel_plate"
+    }
+  },
+  "pattern": [
+    "DAD",
+    "APA",
+    "DAD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:elite_circuit"
+  }
+}

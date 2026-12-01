@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "minecraft:crafter"
+    },
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "ECE",
+    "SMS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:molecular_assembler"
+  }
+}

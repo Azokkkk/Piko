@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "piko:astral_bricks"
+    },
+    "S": {
+      "item": "piko:celestial_shard"
+    }
+  },
+  "pattern": [
+    "###",
+    "#S#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "piko:sanctuary_bricks"
+  }
+}

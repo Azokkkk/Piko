@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "piko:block/sanctuary_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "piko:block/sanctuary_pillar"
+    },
+    "axis=z": {
+      "model": "piko:block/sanctuary_pillar_horizontal",
+      "x": 90
+    }
+  }
+}

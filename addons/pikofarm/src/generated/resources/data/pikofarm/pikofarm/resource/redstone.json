@@ -1,0 +1,15 @@
+{
+  "inputs": [
+    {
+      "tag": "c:dusts/redstone"
+    },
+    {
+      "tag": "c:ores/redstone"
+    }
+  ],
+  "product": {
+    "tag": "c:dusts/redstone"
+  },
+  "rank": 1,
+  "stability": 92
+}

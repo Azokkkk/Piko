@@ -1,0 +1,26 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:cosmic_circuit"
+    },
+    "I": {
+      "item": "piko:astralium_ingot"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "PMP",
+    "ICI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:ultimate_tier_kit"
+  }
+}

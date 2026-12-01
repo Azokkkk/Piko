@@ -1,0 +1,21 @@
+{
+  "inputs": [
+    {
+      "tag": "c:ingots/osmium"
+    },
+    {
+      "tag": "c:ores/osmium"
+    },
+    {
+      "tag": "c:raw_materials/osmium"
+    },
+    {
+      "tag": "c:dusts/osmium"
+    }
+  ],
+  "product": {
+    "tag": "c:ingots/osmium"
+  },
+  "rank": 1,
+  "stability": 95
+}

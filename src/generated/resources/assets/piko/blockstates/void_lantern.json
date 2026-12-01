@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "piko:block/void_lantern"
+    },
+    "hanging=true": {
+      "model": "piko:block/void_lantern_hanging"
+    }
+  }
+}

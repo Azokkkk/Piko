@@ -1,0 +1,6 @@
+{
+  "parent": "pikofarm:block/m3d/catalyst_generator_body",
+  "textures": {
+    "front": "pikofarm:block/catalyst_generator_front"
+  }
+}

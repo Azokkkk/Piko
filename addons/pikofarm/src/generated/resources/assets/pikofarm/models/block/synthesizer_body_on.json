@@ -1,0 +1,6 @@
+{
+  "parent": "pikofarm:block/m3d/synthesizer_body",
+  "textures": {
+    "front": "pikofarm:block/synthesizer_front_on"
+  }
+}

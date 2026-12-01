@@ -1,0 +1,17 @@
+{
+  "catalyst": "pikofarm:crystal_catalyst",
+  "inputs": [
+    {
+      "tag": "c:gems/quartz"
+    },
+    {
+      "tag": "c:ores/quartz"
+    }
+  ],
+  "matter": 4,
+  "product": {
+    "tag": "c:gems/quartz"
+  },
+  "rank": 2,
+  "stability": 82
+}

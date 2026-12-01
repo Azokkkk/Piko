@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "B": {
+      "item": "piko:blank_pattern"
+    },
+    "D": {
+      "item": "piko:data_cable"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "AMA",
+    "PDP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:pattern_provider"
+  }
+}

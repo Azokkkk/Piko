@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/teleporter_screen",
+  "textures": {
+    "front": "piko:block/teleporter_front_on"
+  }
+}

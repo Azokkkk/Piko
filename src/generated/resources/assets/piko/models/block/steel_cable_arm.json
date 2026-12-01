@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/cable_arm",
+  "textures": {
+    "cable": "piko:block/steel_cable"
+  }
+}

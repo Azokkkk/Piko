@@ -1,0 +1,20 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "B": {
+      "item": "piko:forge_bricks"
+    },
+    "K": {
+      "item": "minecraft:bucket"
+    }
+  },
+  "pattern": [
+    "B B",
+    "BKB",
+    "B B"
+  ],
+  "result": {
+    "count": 2,
+    "id": "piko:forge_drain"
+  }
+}

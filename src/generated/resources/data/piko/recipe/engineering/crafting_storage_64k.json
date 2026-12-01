@@ -1,0 +1,23 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:cosmic_circuit"
+    },
+    "I": {
+      "item": "piko:nebulite_ingot"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    }
+  },
+  "pattern": [
+    "NIN",
+    "ICI",
+    "NIN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:crafting_storage_64k"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:leathers"
+    },
+    {
+      "tag": "c:leathers"
+    },
+    {
+      "item": "piko:stellarite_ingot"
+    },
+    {
+      "item": "piko:nebula_crystal"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:pikocat_collar"
+  }
+}

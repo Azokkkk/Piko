@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nebula_mutton": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:nebula_mutton"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:cooked_nebula_mutton_from_smoking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_nebula_mutton"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:cooked_nebula_mutton_from_smoking"
+    ]
+  }
+}

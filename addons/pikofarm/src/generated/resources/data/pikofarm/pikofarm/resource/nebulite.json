@@ -1,0 +1,15 @@
+{
+  "alloy": true,
+  "catalyst": "pikofarm:crystal_catalyst",
+  "inputs": [
+    {
+      "tag": "c:ingots/nebulite"
+    }
+  ],
+  "matter": 4,
+  "product": {
+    "tag": "c:ingots/nebulite"
+  },
+  "rank": 2,
+  "stability": 62
+}

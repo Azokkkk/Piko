@@ -1,0 +1,14 @@
+{
+  "catalyst": "pikofarm:crystal_catalyst",
+  "inputs": [
+    {
+      "tag": "c:gems/amethyst"
+    }
+  ],
+  "matter": 4,
+  "product": {
+    "tag": "c:gems/amethyst"
+  },
+  "rank": 2,
+  "stability": 82
+}

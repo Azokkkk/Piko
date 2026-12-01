@@ -1,0 +1,6 @@
+{
+  "parent": "pikofarm:block/m3d/dna_server_screen",
+  "textures": {
+    "front": "pikofarm:block/dna_server_front_on"
+  }
+}

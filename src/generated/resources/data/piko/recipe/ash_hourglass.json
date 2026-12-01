@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:white_dwarf_ash"
+    },
+    {
+      "item": "piko:white_dwarf_ash"
+    },
+    {
+      "item": "piko:white_dwarf_ash"
+    },
+    {
+      "item": "piko:white_dwarf_ash"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "tag": "c:glass_blocks"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:ash_hourglass"
+  }
+}

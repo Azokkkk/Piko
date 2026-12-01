@@ -1,0 +1,59 @@
+{
+  "parent": "minecraft:block/block",
+  "elements": [
+    {
+      "faces": {
+        "east": {
+          "texture": "#band",
+          "uv": [
+            0.0,
+            0.0,
+            16.0,
+            1.0
+          ]
+        },
+        "north": {
+          "texture": "#band",
+          "uv": [
+            0.0,
+            0.0,
+            16.0,
+            1.0
+          ]
+        },
+        "south": {
+          "texture": "#band",
+          "uv": [
+            0.0,
+            0.0,
+            16.0,
+            1.0
+          ]
+        },
+        "west": {
+          "texture": "#band",
+          "uv": [
+            0.0,
+            0.0,
+            16.0,
+            1.0
+          ]
+        }
+      },
+      "from": [
+        -0.05,
+        0.5,
+        -0.05
+      ],
+      "to": [
+        16.05,
+        1.5,
+        16.05
+      ]
+    }
+  ],
+  "textures": {
+    "band": "piko:block/tier_band_advanced",
+    "particle": "#band"
+  }
+}

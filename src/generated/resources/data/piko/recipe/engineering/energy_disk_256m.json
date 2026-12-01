@@ -1,0 +1,23 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "A": {
+      "item": "piko:astralium_ingot"
+    },
+    "K": {
+      "item": "piko:cosmic_battery"
+    },
+    "S": {
+      "item": "piko:stellar_core"
+    }
+  },
+  "pattern": [
+    "KAK",
+    "ASA",
+    "KAK"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:energy_disk_256m"
+  }
+}

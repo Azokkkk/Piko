@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:raw_materials/copper"
+  },
+  "result": {
+    "amount": 216,
+    "id": "piko:molten_copper"
+  }
+}

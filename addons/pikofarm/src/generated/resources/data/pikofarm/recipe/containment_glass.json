@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "tag": "c:dyes/magenta"
+    },
+    "G": {
+      "tag": "c:glass_blocks"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "GIG",
+    "IDI",
+    "GIG"
+  ],
+  "result": {
+    "count": 4,
+    "id": "pikofarm:containment_glass"
+  }
+}

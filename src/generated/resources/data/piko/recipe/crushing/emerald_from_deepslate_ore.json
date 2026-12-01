@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 4,
+      "item": "minecraft:deepslate_emerald_ore"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "minecraft:emerald"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pikoium": {
+      "conditions": {
+        "items": [
+          {
+            "items": "pikofarm:pikoium_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "pikofarm:universal_factory_casing"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pikoium"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "pikofarm:universal_factory_casing"
+    ]
+  }
+}

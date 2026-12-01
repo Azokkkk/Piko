@@ -1,0 +1,27 @@
+{
+  "parent": "piko:stellar_portal",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.teleporter.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:teleporter"
+    },
+    "title": {
+      "translate": "advancements.piko.teleporter.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,18 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "exclusion_zone": {
+      "chunk_count": 4,
+      "other_set": "piko:abyss"
+    },
+    "salt": 20261126,
+    "separation": 32,
+    "spacing": 96
+  },
+  "structures": [
+    {
+      "structure": "piko:celestial_crown",
+      "weight": 1
+    }
+  ]
+}

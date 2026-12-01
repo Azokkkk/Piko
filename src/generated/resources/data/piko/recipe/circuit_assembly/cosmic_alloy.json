@@ -1,0 +1,21 @@
+{
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 4,
+      "tag": "c:ingots/stellarite"
+    },
+    {
+      "count": 2,
+      "tag": "c:gems/nebula"
+    },
+    {
+      "count": 1,
+      "tag": "c:nether_stars"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "piko:cosmic_alloy"
+  }
+}

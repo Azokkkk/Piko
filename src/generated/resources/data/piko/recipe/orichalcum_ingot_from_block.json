@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:orichalcum_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "piko:orichalcum_ingot"
+  }
+}

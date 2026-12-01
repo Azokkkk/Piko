@@ -1,0 +1,47 @@
+{
+  "parent": "piko:item/tool3d/sword_stellarite",
+  "overrides": [
+    {
+      "model": "piko:item/sword_stellar_steel",
+      "predicate": {
+        "piko:tier": 0.1
+      }
+    },
+    {
+      "model": "piko:item/sword_nebulite",
+      "predicate": {
+        "piko:tier": 0.2
+      }
+    },
+    {
+      "model": "piko:item/sword_orichalcum",
+      "predicate": {
+        "piko:tier": 0.3
+      }
+    },
+    {
+      "model": "piko:item/sword_astralium",
+      "predicate": {
+        "piko:tier": 0.4
+      }
+    },
+    {
+      "model": "piko:item/sword_ardent_celestium",
+      "predicate": {
+        "piko:tier": 0.5
+      }
+    },
+    {
+      "model": "piko:item/sword_aurorium",
+      "predicate": {
+        "piko:tier": 0.6
+      }
+    },
+    {
+      "model": "piko:item/sword_abyssium",
+      "predicate": {
+        "piko:tier": 0.7
+      }
+    }
+  ]
+}

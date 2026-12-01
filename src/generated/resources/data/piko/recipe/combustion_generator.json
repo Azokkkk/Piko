@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "piko:basic_circuit"
+    },
+    "C": {
+      "item": "piko:copper_coil"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "CFC",
+    "PBP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:combustion_generator"
+  }
+}

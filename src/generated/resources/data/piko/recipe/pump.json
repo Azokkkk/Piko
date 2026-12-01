@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "C": {
+      "item": "piko:basic_circuit"
+    },
+    "F": {
+      "item": "piko:copper_fluid_pipe"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PBP",
+    "CMC",
+    "PFP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:pump"
+  }
+}

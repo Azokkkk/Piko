@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:eternity_cog"
+    },
+    {
+      "item": "piko:eternity_cog"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:captive_star"
+  }
+}

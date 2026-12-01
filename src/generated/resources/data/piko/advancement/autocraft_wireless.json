@@ -1,0 +1,34 @@
+{
+  "parent": "piko:autocraft_launch",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:wireless_crafting_terminal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.autocraft_wireless.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:wireless_crafting_terminal"
+    },
+    "title": {
+      "translate": "advancements.piko.autocraft_wireless.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

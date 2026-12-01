@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_orichalcum": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:raw_orichalcum"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:orichalcum_ingot_from_raw_blasting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_orichalcum"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:orichalcum_ingot_from_raw_blasting"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/casting_table_screen",
+  "textures": {
+    "front": "piko:block/casting_table_front_on"
+  }
+}

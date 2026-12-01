@@ -1,0 +1,23 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "F": {
+      "item": "piko:steel_fluid_pipe"
+    },
+    "R": {
+      "item": "piko:reactor_casing"
+    }
+  },
+  "pattern": [
+    "RFR",
+    "FEF",
+    "RFR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:plasma_port"
+  }
+}

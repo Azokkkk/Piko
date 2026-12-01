@@ -1,0 +1,14 @@
+{
+  "catalyst": "pikofarm:stellar_catalyst",
+  "inputs": [
+    {
+      "tag": "c:gems/celestial_shard"
+    }
+  ],
+  "matter": 8,
+  "product": {
+    "tag": "c:gems/celestial_shard"
+  },
+  "rank": 3,
+  "stability": 45
+}

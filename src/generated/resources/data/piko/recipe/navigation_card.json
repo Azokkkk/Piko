@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "piko:teleport_card"
+    },
+    {
+      "item": "piko:guardian_core"
+    },
+    {
+      "tag": "c:ingots/celestium"
+    },
+    {
+      "tag": "c:ingots/celestium"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:navigation_card"
+  }
+}

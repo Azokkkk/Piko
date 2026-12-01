@@ -1,0 +1,12 @@
+{
+  "type": "pikofarm:dna_mutation",
+  "chance": 0.5,
+  "energy": 8000,
+  "inputs": [
+    {
+      "min_quality": 95,
+      "resource": "pikofarm:iron"
+    }
+  ],
+  "result": "pikofarm:reinforced_iron"
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "piko:piko",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.pikocat.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:stellar_kibble"
+    },
+    "title": {
+      "translate": "advancements.piko.pikocat.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

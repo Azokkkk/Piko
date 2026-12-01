@@ -1,0 +1,15 @@
+{
+  "type": "pikofarm:dna_mutation",
+  "catalyst": "pikofarm:cryogenic_catalyst",
+  "chance": 0.4,
+  "energy": 8000,
+  "inputs": [
+    {
+      "resource": "pikofarm:copper"
+    },
+    {
+      "resource": "pikofarm:nanocarbon"
+    }
+  ],
+  "result": "pikofarm:superconductor"
+}

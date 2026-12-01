@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "piko:block/induction_heater"
+    },
+    "lit=true": {
+      "model": "piko:block/induction_heater_on"
+    }
+  }
+}

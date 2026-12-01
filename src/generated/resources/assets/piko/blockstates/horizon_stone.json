@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "erode=0": {
+      "model": "piko:block/horizon_stone_0"
+    },
+    "erode=1": {
+      "model": "piko:block/horizon_stone_1"
+    },
+    "erode=2": {
+      "model": "piko:block/horizon_stone_2"
+    }
+  }
+}

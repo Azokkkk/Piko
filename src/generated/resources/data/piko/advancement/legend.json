@@ -1,0 +1,44 @@
+{
+  "parent": "piko:epic",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "components": {
+              "piko:tool_tier": "piko:astralium"
+            },
+            "items": [
+              "piko:pickaxe",
+              "piko:axe",
+              "piko:shovel",
+              "piko:sword",
+              "piko:hammer",
+              "piko:excavator"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.legend.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "piko:hammer"
+    },
+    "title": {
+      "translate": "advancements.piko.legend.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

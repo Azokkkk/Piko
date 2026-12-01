@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "piko:nebula_mutton"
+  },
+  "result": {
+    "count": 1,
+    "id": "piko:cooked_nebula_mutton"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "piko:generator",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:copper_cable"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.cables.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:copper_cable"
+    },
+    "title": {
+      "translate": "advancements.piko.cables.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

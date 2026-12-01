@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "piko:melts_to/archon_essence"
+  },
+  "result": {
+    "amount": 288,
+    "id": "piko:archon_essence"
+  }
+}

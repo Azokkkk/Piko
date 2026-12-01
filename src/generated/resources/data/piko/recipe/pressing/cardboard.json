@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "piko:pressing",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "create:pulp"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "create:cardboard"
+  }
+}

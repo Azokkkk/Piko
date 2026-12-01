@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 2,
+      "item": "piko:advanced_circuit"
+    },
+    {
+      "count": 4,
+      "tag": "c:glass_blocks"
+    },
+    {
+      "count": 4,
+      "tag": "c:ingots/copper"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:chemical_disk_64"
+  }
+}

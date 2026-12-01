@@ -1,0 +1,26 @@
+{
+  "parent": "pikofarm:dna_server",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.first_research.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:research_computer"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.first_research.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

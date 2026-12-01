@@ -1,0 +1,8 @@
+{
+  "parent": "piko:block/kinetic_block_base",
+  "textures": {
+    "back": "piko:block/electric_motor_back",
+    "front": "piko:block/electric_motor_front",
+    "side": "piko:block/machine_side"
+  }
+}

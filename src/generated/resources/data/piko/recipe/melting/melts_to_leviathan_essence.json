@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "piko:melts_to/leviathan_essence"
+  },
+  "result": {
+    "amount": 288,
+    "id": "piko:leviathan_essence"
+  }
+}

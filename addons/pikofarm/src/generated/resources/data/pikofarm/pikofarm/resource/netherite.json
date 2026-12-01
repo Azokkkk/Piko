@@ -1,0 +1,14 @@
+{
+  "catalyst": "pikofarm:nether_catalyst",
+  "inputs": [
+    {
+      "tag": "c:ingots/netherite"
+    }
+  ],
+  "matter": 8,
+  "product": {
+    "tag": "c:ingots/netherite"
+  },
+  "rank": 3,
+  "stability": 35
+}

@@ -1,0 +1,13 @@
+{
+  "type": "piko:pressing",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:plates/steel"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:ingot_mold"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/cable_core",
+  "textures": {
+    "cable": "piko:block/cosmic_cable"
+  }
+}

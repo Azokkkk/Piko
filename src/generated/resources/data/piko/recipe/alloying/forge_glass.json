@@ -1,0 +1,17 @@
+{
+  "type": "piko:alloying",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:glass_blocks"
+    },
+    {
+      "count": 1,
+      "item": "piko:refractory_dust"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:forge_glass"
+  }
+}

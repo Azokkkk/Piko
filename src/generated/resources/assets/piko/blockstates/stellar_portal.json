@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "piko:block/stellar_portal_ns"
+    },
+    "axis=z": {
+      "model": "piko:block/stellar_portal_ew"
+    }
+  }
+}

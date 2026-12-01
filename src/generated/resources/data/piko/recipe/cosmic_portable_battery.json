@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": {
+      "item": "piko:advanced_portable_battery"
+    },
+    "C": {
+      "item": "piko:cosmic_circuit"
+    },
+    "F": {
+      "item": "piko:fusion_cell"
+    },
+    "X": {
+      "item": "piko:cosmic_alloy"
+    }
+  },
+  "pattern": [
+    "XFX",
+    "CBC",
+    "XFX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:cosmic_portable_battery"
+  }
+}

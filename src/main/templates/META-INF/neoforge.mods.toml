@@ -1,0 +1,88 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="${mod_issues_url}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="${mod_url}"
+authors="${mod_authors}"
+credits="Style des machines inspire d'Oritech (Rearth, CC0 1.0), de Mekanism et d'AE2 : rien n'est copie, tout est redessine. Tutos 3D par Ponder et Flywheel (Creators of Create, MIT)."
+description='''
+Machines industrielles electriques, armure galactique a modules, stockage informatique et fabrication automatique, reacteur de fin de jeu, boss et Stellaria, une dimension d'iles flottantes sous les etoiles. Compatible Create, Mekanism, Mystical Agriculture et JEI (tous optionnels).
+'''
+
+# Version de l'API publique de Piko : les addons la lisent ici (fr.piko.api.PikoApi.VERSION)
+[modproperties.${mod_id}]
+apiVersion="${piko_api_version}"
+
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="create"
+    type="optional"
+    versionRange="[6.0.10,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="mekanism"
+    type="optional"
+    versionRange="[10.7,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# Mystical Agriculture : Piko y ajoute les graines de ses ressources (compat/mystical)
+[[dependencies.${mod_id}]]
+    modId="mysticalagriculture"
+    type="optional"
+    versionRange="[8.0.29,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# Curios : le terminal sans fil se porte dans sa case « charme » (lue par sa capacite, sans dependance de compilation)
+[[dependencies.${mod_id}]]
+    modId="curios"
+    type="optional"
+    versionRange="[9.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="jei"
+    type="optional"
+    versionRange="*"
+    ordering="NONE"
+    side="BOTH"
+
+# Tutos 3D : Ponder et Flywheel sont embarques dans le jar Piko (jarJar)
+[[dependencies.${mod_id}]]
+    modId="ponder"
+    type="required"
+    versionRange="[1.0.82,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="flywheel"
+    type="required"
+    versionRange="[1.0.6,2.0)"
+    ordering="NONE"
+    side="BOTH"

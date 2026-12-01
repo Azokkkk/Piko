@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_archon_halo": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:archon_halo"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:void_lure"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_archon_halo"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:void_lure"
+    ]
+  }
+}

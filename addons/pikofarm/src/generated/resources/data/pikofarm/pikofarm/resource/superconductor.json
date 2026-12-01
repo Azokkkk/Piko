@@ -1,0 +1,10 @@
+{
+  "catalyst": "pikofarm:quantum_catalyst",
+  "inputs": [],
+  "matter": 8,
+  "product": {
+    "item": "pikofarm:superconductor_ingot"
+  },
+  "rank": 4,
+  "stability": 45
+}

@@ -1,0 +1,69 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "piko:basic_circuit"
+  },
+  "transitional_item": {
+    "id": "piko:incomplete_advanced_circuit"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "piko:advanced_circuit",
+      "chance": 100.0
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "piko:incomplete_advanced_circuit"
+        },
+        {
+          "tag": "c:gems/nebula"
+        }
+      ],
+      "results": [
+        {
+          "id": "piko:incomplete_advanced_circuit"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "piko:incomplete_advanced_circuit"
+        },
+        {
+          "tag": "c:ingots/stellarite"
+        }
+      ],
+      "results": [
+        {
+          "id": "piko:incomplete_advanced_circuit"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "piko:incomplete_advanced_circuit"
+        }
+      ],
+      "results": [
+        {
+          "id": "piko:incomplete_advanced_circuit"
+        }
+      ]
+    }
+  ]
+}

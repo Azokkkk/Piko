@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 1,
+      "tag": "c:rods/blaze"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:blaze_powder"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:summoning_crystal"
+    },
+    {
+      "item": "piko:ardent_celestium_ingot"
+    },
+    {
+      "item": "piko:ardent_celestium_ingot"
+    },
+    {
+      "item": "piko:ardent_celestium_ingot"
+    },
+    {
+      "item": "piko:ardent_celestium_ingot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:star_prayer"
+  }
+}

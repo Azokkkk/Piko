@@ -1,0 +1,15 @@
+{
+  "type": "pikofarm:dna_mutation",
+  "chance": 0.4,
+  "energy": 16000,
+  "inputs": [
+    {
+      "min_quality": 80,
+      "resource": "pikofarm:coal"
+    }
+  ],
+  "modules": {
+    "pikofarm:pressure": 2
+  },
+  "result": "pikofarm:nanocarbon"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "pikofarm:block/m3d/spectrometer_top",
+  "textures": {
+    "front": "pikofarm:block/spectrometer_front"
+  }
+}

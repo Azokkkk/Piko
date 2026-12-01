@@ -1,0 +1,56 @@
+{
+  "parent": "piko:forge",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:stellar_steel_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:nebulite_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_2": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:astralium_ingot"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.alloy.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "piko:stellar_steel_ingot"
+    },
+    "title": {
+      "translate": "advancements.piko.alloy.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0",
+      "item_1",
+      "item_2"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

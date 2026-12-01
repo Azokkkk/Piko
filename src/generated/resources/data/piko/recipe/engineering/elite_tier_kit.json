@@ -1,0 +1,26 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:elite_circuit"
+    },
+    "I": {
+      "item": "piko:nebulite_ingot"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "PMP",
+    "ICI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:elite_tier_kit"
+  }
+}

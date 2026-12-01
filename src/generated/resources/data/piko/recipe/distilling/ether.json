@@ -1,0 +1,11 @@
+{
+  "type": "piko:distilling",
+  "input": {
+    "item": "piko:nebula_dust"
+  },
+  "result": {
+    "amount": 500,
+    "id": "piko:ether"
+  },
+  "water": 500
+}

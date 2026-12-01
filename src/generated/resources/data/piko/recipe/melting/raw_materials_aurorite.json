@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:raw_materials/aurorite"
+  },
+  "result": {
+    "amount": 216,
+    "id": "piko:molten_aurorite"
+  }
+}

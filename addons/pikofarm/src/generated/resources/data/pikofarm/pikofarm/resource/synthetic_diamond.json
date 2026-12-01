@@ -1,0 +1,11 @@
+{
+  "catalyst": "pikofarm:crystal_catalyst",
+  "inputs": [],
+  "matter": 4,
+  "product": {
+    "tag": "c:gems/diamond"
+  },
+  "rank": 2,
+  "required_module": "pikofarm:pressure",
+  "stability": 85
+}

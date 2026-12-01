@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "piko:block/machine_bottom",
+    "side": "piko:block/engineering_table_side",
+    "top": "piko:block/engineering_table_top"
+  }
+}

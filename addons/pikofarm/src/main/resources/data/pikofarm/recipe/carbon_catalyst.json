@@ -1,0 +1,13 @@
+{
+  "type": "piko:pressing",
+  "ingredients": [
+    {
+      "item": "pikofarm:carbon_dust",
+      "count": 2
+    }
+  ],
+  "result": {
+    "id": "pikofarm:carbon_catalyst",
+    "count": 1
+  }
+}

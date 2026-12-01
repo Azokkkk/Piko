@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_astral_stone": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:astral_stone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:astral_bricks_from_astral_stone_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_astral_stone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:astral_bricks_from_astral_stone_stonecutting"
+    ]
+  }
+}

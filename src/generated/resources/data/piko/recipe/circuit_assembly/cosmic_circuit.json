@@ -1,0 +1,21 @@
+{
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 2,
+      "item": "piko:elite_circuit"
+    },
+    {
+      "count": 1,
+      "item": "piko:cosmic_alloy"
+    },
+    {
+      "count": 2,
+      "tag": "c:gems/nebula"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:cosmic_circuit"
+  }
+}

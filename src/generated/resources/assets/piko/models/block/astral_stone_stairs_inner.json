@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "piko:block/astral_stone",
+    "side": "piko:block/astral_stone",
+    "top": "piko:block/astral_stone"
+  }
+}

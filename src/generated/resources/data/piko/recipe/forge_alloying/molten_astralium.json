@@ -1,0 +1,19 @@
+{
+  "type": "piko:forge_alloying",
+  "celsius": 2600,
+  "inputs": [
+    {
+      "amount": 1,
+      "id": "piko:molten_orichalcum"
+    },
+    {
+      "amount": 1,
+      "id": "piko:molten_astralite"
+    }
+  ],
+  "plasma": 12,
+  "result": {
+    "amount": 2,
+    "id": "piko:molten_astralium"
+  }
+}

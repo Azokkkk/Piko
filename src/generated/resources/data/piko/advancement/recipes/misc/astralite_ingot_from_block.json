@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_astralite_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:astralite_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:astralite_ingot_from_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_astralite_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:astralite_ingot_from_block"
+    ]
+  }
+}

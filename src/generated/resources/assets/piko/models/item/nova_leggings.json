@@ -1,0 +1,6 @@
+{
+  "parent": "piko:item/nova_armor_3d",
+  "textures": {
+    "particle": "piko:item/nova_leggings"
+  }
+}

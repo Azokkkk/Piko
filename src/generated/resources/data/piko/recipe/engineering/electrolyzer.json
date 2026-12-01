@@ -1,0 +1,32 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "C": {
+      "item": "piko:copper_coil"
+    },
+    "G": {
+      "item": "piko:copper_gas_pipe"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    },
+    "T": {
+      "item": "piko:tank"
+    }
+  },
+  "pattern": [
+    "GCG",
+    "TMT",
+    "PAP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:electrolyzer"
+  }
+}

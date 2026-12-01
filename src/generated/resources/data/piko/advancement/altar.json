@@ -1,0 +1,34 @@
+{
+  "parent": "piko:alloy",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:infusion_altar"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.altar.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:infusion_altar"
+    },
+    "title": {
+      "translate": "advancements.piko.altar.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

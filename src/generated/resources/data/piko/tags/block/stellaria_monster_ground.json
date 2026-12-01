@@ -1,0 +1,10 @@
+{
+  "values": [
+    "piko:void_grass",
+    "piko:void_soil",
+    "piko:star_snow",
+    "piko:star_ice",
+    "piko:star_ash",
+    "piko:scoria"
+  ]
+}

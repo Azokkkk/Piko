@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:ingots/celestium"
+  },
+  "result": {
+    "amount": 144,
+    "id": "piko:molten_celestium"
+  }
+}

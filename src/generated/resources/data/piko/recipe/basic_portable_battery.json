@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": {
+      "item": "piko:basic_circuit"
+    },
+    "E": {
+      "item": "piko:energy_cell"
+    },
+    "L": {
+      "tag": "c:leathers"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PLP",
+    "ECE",
+    "PEP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:basic_portable_battery"
+  }
+}

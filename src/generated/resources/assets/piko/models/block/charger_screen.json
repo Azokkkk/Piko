@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/charger_screen",
+  "textures": {
+    "front": "piko:block/charger_front_on"
+  }
+}

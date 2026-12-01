@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:cauldron"
+    },
+    "C": {
+      "item": "piko:basic_circuit"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "K": {
+      "tag": "c:ingots/copper"
+    },
+    "L": {
+      "item": "minecraft:lightning_rod"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "RLR",
+    "KCK",
+    "IAI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "pikofarm:catalyst_generator"
+  }
+}

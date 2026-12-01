@@ -1,0 +1,15 @@
+{
+  "type": "pikofarm:dna_mutation",
+  "catalyst": "pikofarm:stellar_catalyst",
+  "chance": 0.3,
+  "energy": 16000,
+  "inputs": [
+    {
+      "resource": "pikofarm:astralite"
+    },
+    {
+      "resource": "pikofarm:superconductor"
+    }
+  ],
+  "result": "pikofarm:quantum_alloy"
+}

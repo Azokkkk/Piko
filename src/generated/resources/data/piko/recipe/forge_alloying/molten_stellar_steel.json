@@ -1,0 +1,18 @@
+{
+  "type": "piko:forge_alloying",
+  "celsius": 1500,
+  "inputs": [
+    {
+      "amount": 2,
+      "id": "piko:molten_steel"
+    },
+    {
+      "amount": 1,
+      "id": "piko:molten_stellarite"
+    }
+  ],
+  "result": {
+    "amount": 3,
+    "id": "piko:molten_stellar_steel"
+  }
+}

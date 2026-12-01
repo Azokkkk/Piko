@@ -1,0 +1,27 @@
+{
+  "parent": "piko:dying_star",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.chronarch.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "piko:chronarch_trophy"
+    },
+    "title": {
+      "translate": "advancements.piko.chronarch.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

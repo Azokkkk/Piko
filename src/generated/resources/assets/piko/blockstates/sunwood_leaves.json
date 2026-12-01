@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "fruit=none": {
+      "model": "piko:block/sunwood_leaves"
+    },
+    "fruit=picked": {
+      "model": "piko:block/sunwood_leaves"
+    },
+    "fruit=ripe": {
+      "model": "piko:block/sunwood_leaves_fruit"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sanctuary_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:sanctuary_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:sanctuary_brick_wall_from_sanctuary_bricks_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sanctuary_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:sanctuary_brick_wall_from_sanctuary_bricks_stonecutting"
+    ]
+  }
+}

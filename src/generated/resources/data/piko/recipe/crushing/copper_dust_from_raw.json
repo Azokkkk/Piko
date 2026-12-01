@@ -1,0 +1,13 @@
+{
+  "type": "piko:crushing",
+  "ingredients": [
+    {
+      "count": 3,
+      "tag": "c:raw_materials/copper"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "piko:copper_dust"
+  }
+}

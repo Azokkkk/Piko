@@ -1,0 +1,11 @@
+{
+  "feature": "piko:island_underside",
+  "placement": [
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

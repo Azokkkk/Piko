@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "piko:block/anchor_pylon"
+    },
+    "lit=true": {
+      "model": "piko:block/anchor_pylon_lit"
+    }
+  }
+}

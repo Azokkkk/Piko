@@ -1,0 +1,18 @@
+{
+  "values": {
+    "piko_test:test_gas": {
+      "color": "#FF55FF88",
+      "gas": true
+    },
+    "piko_test:test_heat_gas": {
+      "color": "#FFFF8855",
+      "gas": true
+    },
+    "piko_test:test_metal": {
+      "celsius": 1000,
+      "color": "#FF33CC66",
+      "ingot": "minecraft:emerald",
+      "molten": true
+    }
+  }
+}

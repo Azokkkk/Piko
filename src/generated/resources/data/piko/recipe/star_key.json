@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:abyssium_ingot"
+    },
+    {
+      "item": "piko:guardian_core"
+    },
+    {
+      "item": "piko:archon_halo"
+    },
+    {
+      "item": "piko:void_heart"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:star_key"
+  }
+}

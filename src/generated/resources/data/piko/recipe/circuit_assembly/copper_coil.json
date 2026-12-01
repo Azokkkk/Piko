@@ -1,0 +1,17 @@
+{
+  "type": "piko:circuit_assembly",
+  "ingredients": [
+    {
+      "count": 2,
+      "tag": "c:ingots/copper"
+    },
+    {
+      "count": 1,
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "piko:copper_coil"
+  }
+}

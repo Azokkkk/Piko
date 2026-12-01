@@ -1,0 +1,14 @@
+{
+  "type": "piko:casting",
+  "fluid": {
+    "amount": 144,
+    "id": "piko:molten_copper"
+  },
+  "mold": {
+    "item": "piko:ingot_mold"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:copper_ingot"
+  }
+}

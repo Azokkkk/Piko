@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "C": {
+      "item": "piko:copper_coil"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PNP",
+    "CAC",
+    "PNP"
+  ],
+  "result": {
+    "count": 2,
+    "id": "piko:blank_module"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "piko:advanced_circuit"
+    },
+    "I": {
+      "item": "piko:stellar_steel_ingot"
+    },
+    "K": {
+      "item": "pikofarm:copper_machine_core"
+    }
+  },
+  "pattern": [
+    "KIK",
+    "ICI",
+    "KIK"
+  ],
+  "result": {
+    "count": 4,
+    "id": "pikofarm:steel_machine_core"
+  }
+}

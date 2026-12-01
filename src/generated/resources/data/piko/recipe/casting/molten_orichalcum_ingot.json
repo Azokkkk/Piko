@@ -1,0 +1,14 @@
+{
+  "type": "piko:casting",
+  "fluid": {
+    "amount": 144,
+    "id": "piko:molten_orichalcum"
+  },
+  "mold": {
+    "item": "piko:ingot_mold"
+  },
+  "result": {
+    "count": 1,
+    "id": "piko:orichalcum_ingot"
+  }
+}

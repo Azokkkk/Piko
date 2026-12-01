@@ -1,0 +1,14 @@
+{
+  "catalyst": "pikofarm:nether_catalyst",
+  "inputs": [
+    {
+      "item": "minecraft:wither_skeleton_skull"
+    }
+  ],
+  "matter": 8,
+  "product": {
+    "item": "minecraft:wither_skeleton_skull"
+  },
+  "rank": 3,
+  "stability": 50
+}

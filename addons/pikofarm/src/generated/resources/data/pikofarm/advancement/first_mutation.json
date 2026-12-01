@@ -1,0 +1,27 @@
+{
+  "parent": "pikofarm:first_fusion",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.first_mutation.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:unstable_matter"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.first_mutation.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

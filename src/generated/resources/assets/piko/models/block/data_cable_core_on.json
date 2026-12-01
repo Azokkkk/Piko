@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/cable_core_on",
+  "textures": {
+    "cable": "piko:block/data_cable_on"
+  }
+}

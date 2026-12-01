@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:ingots/copper"
+  },
+  "result": {
+    "amount": 144,
+    "id": "piko:molten_copper"
+  }
+}

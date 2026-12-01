@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "piko:polished_astral_stone"
+    },
+    "S": {
+      "item": "piko:celestial_shard"
+    }
+  },
+  "pattern": [
+    " S ",
+    " P ",
+    "PPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:star_statue"
+  }
+}

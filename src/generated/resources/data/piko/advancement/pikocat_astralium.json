@@ -1,0 +1,27 @@
+{
+  "parent": "piko:pikocat",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.pikocat_astralium.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "piko:pikocat_claws_astralium"
+    },
+    "title": {
+      "translate": "advancements.piko.pikocat_astralium.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

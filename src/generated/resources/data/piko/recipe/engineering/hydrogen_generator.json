@@ -1,0 +1,29 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "B": {
+      "item": "piko:combustion_generator"
+    },
+    "C": {
+      "item": "piko:copper_coil"
+    },
+    "G": {
+      "item": "piko:copper_gas_pipe"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PGP",
+    "CMC",
+    "PBP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:hydrogen_generator"
+  }
+}

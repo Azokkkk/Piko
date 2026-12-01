@@ -1,0 +1,48 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="${mod_issues_url}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="${mod_url}"
+authors="${mod_authors}"
+credits="Addon de Piko. Machines a modules a la facon d'Oritech (Rearth, CC0 1.0) : rien n'est copie, tout est redessine."
+description='''
+On ne cultive pas les ressources, on les copie : analyse une matiere au spectrometre, range son ADN au Serveur ADN, puis reproduis-la au synthetiseur, seul ou relie au reseau de Piko.
+'''
+
+# La version minimale de l'API de Piko que l'addon attend (verifiee au chargement)
+[modproperties.${mod_id}]
+pikoApiMin="${piko_api_min}"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Piko : l'addon se charge apres lui, et les deux cotes doivent l'avoir (registres synchronises)
+[[dependencies.${mod_id}]]
+    modId="piko"
+    type="required"
+    versionRange="[${piko_version},)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="jei"
+    type="optional"
+    versionRange="*"
+    ordering="NONE"
+    side="BOTH"

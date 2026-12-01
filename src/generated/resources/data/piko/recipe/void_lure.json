@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "piko:aurorium_ingot"
+    },
+    {
+      "item": "piko:aurorium_ingot"
+    },
+    {
+      "item": "piko:aurorium_ingot"
+    },
+    {
+      "item": "piko:aurorium_ingot"
+    },
+    {
+      "item": "piko:archon_halo"
+    },
+    {
+      "item": "piko:raw_abyssite"
+    },
+    {
+      "item": "piko:raw_abyssite"
+    },
+    {
+      "item": "piko:raw_abyssite"
+    },
+    {
+      "item": "piko:raw_abyssite"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:void_lure"
+  }
+}

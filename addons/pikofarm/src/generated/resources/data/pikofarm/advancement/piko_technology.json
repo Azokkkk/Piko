@@ -1,0 +1,27 @@
+{
+  "parent": "pikofarm:rank_three",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.piko_technology.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:piko_fabricator"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.piko_technology.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

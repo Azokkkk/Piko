@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "piko:astral_bricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "piko:astral_brick_stairs"
+  }
+}

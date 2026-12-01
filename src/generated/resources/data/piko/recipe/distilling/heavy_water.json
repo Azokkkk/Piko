@@ -1,0 +1,11 @@
+{
+  "type": "piko:distilling",
+  "input": {
+    "item": "piko:astralite_shard"
+  },
+  "result": {
+    "amount": 1000,
+    "id": "piko:heavy_water"
+  },
+  "water": 1000
+}

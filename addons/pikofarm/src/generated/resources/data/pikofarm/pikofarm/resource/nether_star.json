@@ -1,0 +1,14 @@
+{
+  "catalyst": "pikofarm:nether_catalyst",
+  "inputs": [
+    {
+      "item": "minecraft:nether_star"
+    }
+  ],
+  "matter": 24,
+  "product": {
+    "item": "minecraft:nether_star"
+  },
+  "rank": 3,
+  "stability": 25
+}

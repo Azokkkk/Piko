@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "piko:cosmic_circuit"
+    },
+    "I": {
+      "item": "piko:astralium_ingot"
+    },
+    "K": {
+      "item": "pikofarm:cosmic_machine_core"
+    }
+  },
+  "pattern": [
+    "KIK",
+    "ICI",
+    "KIK"
+  ],
+  "result": {
+    "count": 4,
+    "id": "pikofarm:stellar_machine_core"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:cosmic_alloy"
+    },
+    "B": {
+      "item": "piko:advanced_battery"
+    },
+    "C": {
+      "item": "piko:elite_circuit"
+    }
+  },
+  "pattern": [
+    "CBC",
+    "BAB",
+    "CBC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:cosmic_battery"
+  }
+}

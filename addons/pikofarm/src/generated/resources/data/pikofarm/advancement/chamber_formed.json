@@ -1,0 +1,26 @@
+{
+  "parent": "pikofarm:rank_two",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.chamber_formed.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:fusion_chamber"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.chamber_formed.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,252 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_error",
+        "x": 90
+      },
+      "when": {
+        "error": "true",
+        "facing": "down"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_on",
+        "x": 90
+      },
+      "when": {
+        "error": "false",
+        "facing": "down",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface",
+        "x": 90
+      },
+      "when": {
+        "error": "false",
+        "facing": "down",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_error",
+        "x": 270
+      },
+      "when": {
+        "error": "true",
+        "facing": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_on",
+        "x": 270
+      },
+      "when": {
+        "error": "false",
+        "facing": "up",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface",
+        "x": 270
+      },
+      "when": {
+        "error": "false",
+        "facing": "up",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_error"
+      },
+      "when": {
+        "error": "true",
+        "facing": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_on"
+      },
+      "when": {
+        "error": "false",
+        "facing": "north",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface"
+      },
+      "when": {
+        "error": "false",
+        "facing": "north",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_error",
+        "y": 180
+      },
+      "when": {
+        "error": "true",
+        "facing": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_on",
+        "y": 180
+      },
+      "when": {
+        "error": "false",
+        "facing": "south",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface",
+        "y": 180
+      },
+      "when": {
+        "error": "false",
+        "facing": "south",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_error",
+        "y": 270
+      },
+      "when": {
+        "error": "true",
+        "facing": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_on",
+        "y": 270
+      },
+      "when": {
+        "error": "false",
+        "facing": "west",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface",
+        "y": 270
+      },
+      "when": {
+        "error": "false",
+        "facing": "west",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_error",
+        "y": 90
+      },
+      "when": {
+        "error": "true",
+        "facing": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_on",
+        "y": 90
+      },
+      "when": {
+        "error": "false",
+        "facing": "east",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface",
+        "y": 90
+      },
+      "when": {
+        "error": "false",
+        "facing": "east",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_socket",
+        "x": 90
+      },
+      "when": {
+        "down": "true",
+        "facing": "up|north|south|west|east"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_socket",
+        "x": 270
+      },
+      "when": {
+        "facing": "down|north|south|west|east",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_socket"
+      },
+      "when": {
+        "facing": "down|up|south|west|east",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_socket",
+        "y": 180
+      },
+      "when": {
+        "facing": "down|up|north|west|east",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_socket",
+        "y": 270
+      },
+      "when": {
+        "facing": "down|up|north|south|east",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/inventory_interface_socket",
+        "y": 90
+      },
+      "when": {
+        "east": "true",
+        "facing": "down|up|north|south|west"
+      }
+    }
+  ]
+}

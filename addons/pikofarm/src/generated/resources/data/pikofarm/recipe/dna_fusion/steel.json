@@ -1,0 +1,12 @@
+{
+  "type": "pikofarm:dna_fusion",
+  "inputs": [
+    {
+      "resource": "pikofarm:iron"
+    },
+    {
+      "resource": "pikofarm:coal"
+    }
+  ],
+  "result": "pikofarm:steel"
+}

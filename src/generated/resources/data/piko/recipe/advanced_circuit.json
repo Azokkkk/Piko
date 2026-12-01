@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "piko:basic_circuit"
+    },
+    "N": {
+      "item": "piko:nebula_crystal"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "piko:stellarite_ingot"
+    }
+  },
+  "pattern": [
+    "RNR",
+    "BSB",
+    "RNR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:advanced_circuit"
+  }
+}

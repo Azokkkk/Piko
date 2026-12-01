@@ -1,0 +1,32 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "B": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "C": {
+      "item": "piko:copper_coil"
+    },
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "G": {
+      "item": "piko:steel_gas_pipe"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "CGC",
+    "BMB",
+    "PEP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:steam_turbine"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "E": {
+      "item": "piko:elite_circuit"
+    },
+    "I": {
+      "item": "piko:nebulite_ingot"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    },
+    "S": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "NIN",
+    "ESE",
+    "NIN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:crafting_storage_16k"
+  }
+}

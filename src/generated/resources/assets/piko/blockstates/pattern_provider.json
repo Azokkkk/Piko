@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "all_sides=false,facing=down": {
+      "model": "piko:block/pattern_provider",
+      "x": 90
+    },
+    "all_sides=false,facing=east": {
+      "model": "piko:block/pattern_provider",
+      "y": 90
+    },
+    "all_sides=false,facing=north": {
+      "model": "piko:block/pattern_provider"
+    },
+    "all_sides=false,facing=south": {
+      "model": "piko:block/pattern_provider",
+      "y": 180
+    },
+    "all_sides=false,facing=up": {
+      "model": "piko:block/pattern_provider",
+      "x": 270
+    },
+    "all_sides=false,facing=west": {
+      "model": "piko:block/pattern_provider",
+      "y": 270
+    },
+    "all_sides=true,facing=down": {
+      "model": "piko:block/pattern_provider_all",
+      "x": 90
+    },
+    "all_sides=true,facing=east": {
+      "model": "piko:block/pattern_provider_all",
+      "y": 90
+    },
+    "all_sides=true,facing=north": {
+      "model": "piko:block/pattern_provider_all"
+    },
+    "all_sides=true,facing=south": {
+      "model": "piko:block/pattern_provider_all",
+      "y": 180
+    },
+    "all_sides=true,facing=up": {
+      "model": "piko:block/pattern_provider_all",
+      "x": 270
+    },
+    "all_sides=true,facing=west": {
+      "model": "piko:block/pattern_provider_all",
+      "y": 270
+    }
+  }
+}

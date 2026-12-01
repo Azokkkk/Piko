@@ -1,0 +1,26 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "B": {
+      "item": "piko:advanced_battery"
+    },
+    "C": {
+      "item": "piko:advanced_circuit"
+    },
+    "E": {
+      "item": "piko:energy_cell"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "PEP",
+    "BCB",
+    "PEP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:energy_disk_4m"
+  }
+}

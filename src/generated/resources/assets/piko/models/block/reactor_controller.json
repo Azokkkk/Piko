@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "piko:block/reactor_casing",
+    "front": "piko:block/reactor_controller_front",
+    "side": "piko:block/reactor_casing",
+    "top": "piko:block/reactor_casing"
+  }
+}

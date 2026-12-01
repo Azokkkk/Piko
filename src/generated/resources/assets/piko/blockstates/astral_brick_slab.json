@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "piko:block/astral_brick_slab"
+    },
+    "type=double": {
+      "model": "piko:block/astral_bricks"
+    },
+    "type=top": {
+      "model": "piko:block/astral_brick_slab_top"
+    }
+  }
+}

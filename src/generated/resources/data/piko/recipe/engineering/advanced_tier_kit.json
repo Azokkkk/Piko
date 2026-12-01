@@ -1,0 +1,26 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "C": {
+      "item": "piko:advanced_circuit"
+    },
+    "I": {
+      "item": "piko:stellar_steel_ingot"
+    },
+    "M": {
+      "item": "piko:machine_frame"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "ICI",
+    "PMP",
+    "ICI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:advanced_tier_kit"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_body"
+      },
+      "when": {
+        "facing": "north",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_body_on"
+      },
+      "when": {
+        "facing": "north",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_top"
+      },
+      "when": {
+        "facing": "north",
+        "port": "none|down|north|south|west|east"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_dock"
+      },
+      "when": {
+        "facing": "north",
+        "port": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_screen"
+      },
+      "when": {
+        "facing": "north",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/recycler_led"
+      },
+      "when": {
+        "facing": "north",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_body",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_body_on",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_top",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "port": "none|down|north|south|west|east"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_dock",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "port": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_screen",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/recycler_led",
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_body",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_body_on",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_top",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "port": "none|down|north|south|west|east"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_dock",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "port": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_screen",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/recycler_led",
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_body",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lit": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_body_on",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_top",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "port": "none|down|north|south|west|east"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_dock",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "port": "up"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/recycler_screen",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "lit": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/recycler_led",
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/machine_port",
+        "x": 90
+      },
+      "when": {
+        "port": "north"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/machine_port",
+        "x": 90,
+        "y": 90
+      },
+      "when": {
+        "port": "east"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/machine_port",
+        "x": 90,
+        "y": 180
+      },
+      "when": {
+        "port": "south"
+      }
+    },
+    {
+      "apply": {
+        "model": "pikofarm:block/m3d/machine_port",
+        "x": 90,
+        "y": 270
+      },
+      "when": {
+        "port": "west"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/machine_tier_band_advanced"
+      },
+      "when": {
+        "tier": "advanced"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/machine_tier_band_elite"
+      },
+      "when": {
+        "tier": "elite"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/machine_tier_band_ultimate"
+      },
+      "when": {
+        "tier": "ultimate"
+      }
+    }
+  ]
+}

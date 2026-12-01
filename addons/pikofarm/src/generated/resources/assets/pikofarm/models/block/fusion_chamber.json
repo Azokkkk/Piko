@@ -1,0 +1,6 @@
+{
+  "parent": "pikofarm:block/m3d/fusion_chamber",
+  "textures": {
+    "front": "pikofarm:block/fusion_chamber_front"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_guardian_core": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:guardian_core"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "piko:interdimensional_range_card"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_guardian_core"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "piko:interdimensional_range_card"
+    ]
+  }
+}

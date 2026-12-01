@@ -1,0 +1,27 @@
+{
+  "parent": "pikofarm:piko_technology",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.factory_formed.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:universal_factory"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.factory_formed.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

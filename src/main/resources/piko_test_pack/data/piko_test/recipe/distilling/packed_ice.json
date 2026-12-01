@@ -1,0 +1,11 @@
+{
+  "type": "piko:distilling",
+  "input": {
+    "item": "minecraft:packed_ice"
+  },
+  "result": {
+    "amount": 300,
+    "id": "piko_test:test_gas"
+  },
+  "water": 200
+}

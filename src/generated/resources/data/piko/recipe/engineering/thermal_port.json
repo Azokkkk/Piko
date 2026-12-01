@@ -1,0 +1,23 @@
+{
+  "type": "piko:engineering",
+  "key": {
+    "B": {
+      "item": "minecraft:bucket"
+    },
+    "G": {
+      "item": "piko:steel_gas_pipe"
+    },
+    "R": {
+      "item": "piko:reactor_casing"
+    }
+  },
+  "pattern": [
+    "RGR",
+    "GBG",
+    "RGR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:thermal_port"
+  }
+}

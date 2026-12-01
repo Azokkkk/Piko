@@ -1,0 +1,26 @@
+{
+  "parent": "pikofarm:first_synthesis",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.first_generated_catalyst.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:catalyst_generator"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.first_generated_catalyst.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

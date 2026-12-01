@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mekanism"
+    }
+  ],
+  "type": "piko:alloying",
+  "ingredients": [
+    {
+      "count": 3,
+      "tag": "c:dusts/copper"
+    },
+    {
+      "count": 1,
+      "tag": "c:dusts/tin"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "mekanism:dust_bronze"
+  }
+}

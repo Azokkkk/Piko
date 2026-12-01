@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "piko:block/frostpine_planks",
+    "side": "piko:block/frostpine_planks",
+    "top": "piko:block/frostpine_planks"
+  }
+}

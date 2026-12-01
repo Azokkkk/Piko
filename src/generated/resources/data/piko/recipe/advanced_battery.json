@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "piko:basic_battery"
+    },
+    "C": {
+      "item": "piko:advanced_circuit"
+    },
+    "N": {
+      "tag": "c:gems/nebula"
+    }
+  },
+  "pattern": [
+    "CBC",
+    "BNB",
+    "CBC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:advanced_battery"
+  }
+}

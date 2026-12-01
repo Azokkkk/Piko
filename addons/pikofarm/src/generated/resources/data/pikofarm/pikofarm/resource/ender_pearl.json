@@ -1,0 +1,14 @@
+{
+  "catalyst": "pikofarm:nether_catalyst",
+  "inputs": [
+    {
+      "tag": "c:ender_pearls"
+    }
+  ],
+  "matter": 8,
+  "product": {
+    "tag": "c:ender_pearls"
+  },
+  "rank": 3,
+  "stability": 55
+}

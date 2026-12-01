@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "piko:basic_circuit"
+    },
+    "D": {
+      "tag": "c:dusts/nebula"
+    },
+    "P": {
+      "tag": "c:plates/steel"
+    }
+  },
+  "pattern": [
+    "DPD",
+    "PCP",
+    "DPD"
+  ],
+  "result": {
+    "count": 4,
+    "id": "piko:blank_pattern"
+  }
+}

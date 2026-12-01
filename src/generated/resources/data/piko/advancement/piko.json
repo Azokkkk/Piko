@@ -1,0 +1,45 @@
+{
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:raw_stellarite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "item_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:stellarite_ore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "piko:textures/block/forge_bricks.png",
+    "description": {
+      "translate": "advancements.piko.piko.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:stellarite_ingot"
+    },
+    "title": {
+      "translate": "advancements.piko.piko.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0",
+      "item_1"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

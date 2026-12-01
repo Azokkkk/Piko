@@ -1,0 +1,17 @@
+{
+  "type": "piko:transmuting",
+  "ingredients": [
+    {
+      "count": 8,
+      "tag": "c:dusts/stellarite"
+    },
+    {
+      "count": 1,
+      "tag": "c:gems/diamond"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:nebula_crystal"
+  }
+}

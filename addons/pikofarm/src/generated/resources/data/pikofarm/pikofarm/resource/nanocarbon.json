@@ -1,0 +1,10 @@
+{
+  "catalyst": "pikofarm:quantum_catalyst",
+  "inputs": [],
+  "matter": 6,
+  "product": {
+    "item": "pikofarm:nanocarbon"
+  },
+  "rank": 4,
+  "stability": 55
+}

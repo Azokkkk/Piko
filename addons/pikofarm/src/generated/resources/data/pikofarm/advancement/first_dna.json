@@ -1,0 +1,26 @@
+{
+  "parent": "piko:piko",
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.pikofarm.first_dna.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "pikofarm:dna_vial"
+    },
+    "title": {
+      "translate": "advancements.pikofarm.first_dna.title"
+    }
+  },
+  "requirements": [
+    [
+      "done"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

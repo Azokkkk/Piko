@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "c:ingots/celestium"
+    },
+    "G": {
+      "tag": "c:ingots/gold"
+    },
+    "S": {
+      "item": "piko:celestial_shard"
+    },
+    "W": {
+      "item": "piko:starwood_planks"
+    }
+  },
+  "pattern": [
+    "SGS",
+    "GCG",
+    " W "
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:orrery"
+  }
+}

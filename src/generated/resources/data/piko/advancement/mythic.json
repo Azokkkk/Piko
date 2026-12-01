@@ -1,0 +1,48 @@
+{
+  "parent": "piko:legend",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "components": {
+              "piko:tool_tier": "piko:abyssium"
+            },
+            "items": [
+              "piko:pickaxe",
+              "piko:axe",
+              "piko:shovel",
+              "piko:sword",
+              "piko:hammer",
+              "piko:excavator",
+              "piko:stellar_helmet",
+              "piko:stellar_chestplate",
+              "piko:stellar_leggings",
+              "piko:stellar_boots"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.piko.mythic.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "piko:pickaxe"
+    },
+    "title": {
+      "translate": "advancements.piko.mythic.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

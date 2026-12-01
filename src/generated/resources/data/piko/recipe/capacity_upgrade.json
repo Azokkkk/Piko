@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "piko:advanced_circuit"
+    },
+    "E": {
+      "item": "piko:energy_cell"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    " E ",
+    "RAR",
+    " E "
+  ],
+  "result": {
+    "count": 1,
+    "id": "piko:capacity_upgrade"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "piko:block/template/m3d/nebula_dissolver_screen",
+  "textures": {
+    "front": "piko:block/nebula_dissolver_front_on"
+  }
+}

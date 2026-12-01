@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:dusts/nebula"
+  },
+  "result": {
+    "amount": 48,
+    "id": "piko:liquid_nebula"
+  }
+}

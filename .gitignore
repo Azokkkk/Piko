@@ -1,0 +1,53 @@
+### Gradle ###
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+### IDE ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/**/out/
+.run/
+.vscode/
+.apt_generated
+.classpath
+.eclipse/
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/**/bin/
+
+### Systeme ###
+.DS_Store
+Thumbs.db
+
+### Minecraft ###
+run/
+!**/src/**/run/
+**/src/generated/**/.cache/
+repo/
+!**/src/**/repo/
+
+### Outils ###
+__pycache__/
+*.pyc
+node_modules/
+# Outils de production des ressources et scripts personnels : ils restent dans le depot prive
+tools/
+addons/pikofarm/tools/
+scripts/
+
+### Secrets et fichiers locaux ###
+.env
+*.env
+.claude/
+.superpowers/
+.impeccable/
+graphify-out/

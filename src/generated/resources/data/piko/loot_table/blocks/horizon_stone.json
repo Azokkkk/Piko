@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "piko:horizon_stone",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "erode": "0"
+              }
+            }
+          ],
+          "name": "piko:horizon_stone"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "piko:blocks/horizon_stone"
+}

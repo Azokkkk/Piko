@@ -1,0 +1,34 @@
+{
+  "parent": "piko:reactor",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:steam_turbine"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.turbine.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:steam_turbine"
+    },
+    "title": {
+      "translate": "advancements.piko.turbine.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

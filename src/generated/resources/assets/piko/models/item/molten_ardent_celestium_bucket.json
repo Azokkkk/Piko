@@ -1,0 +1,5 @@
+{
+  "parent": "neoforge:item/bucket",
+  "fluid": "piko:molten_ardent_celestium",
+  "loader": "neoforge:fluid_container"
+}

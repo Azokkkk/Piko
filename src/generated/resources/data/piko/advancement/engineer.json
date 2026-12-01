@@ -1,0 +1,34 @@
+{
+  "parent": "piko:steel",
+  "criteria": {
+    "item_0": {
+      "conditions": {
+        "items": [
+          {
+            "items": "piko:engineering_table"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.piko.engineer.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "piko:engineering_table"
+    },
+    "title": {
+      "translate": "advancements.piko.engineer.title"
+    }
+  },
+  "requirements": [
+    [
+      "item_0"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

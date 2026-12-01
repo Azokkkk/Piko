@@ -1,0 +1,24 @@
+{
+  "values": [
+    "pikofarm:disintegrator",
+    "pikofarm:spectrometer",
+    "pikofarm:synthesizer",
+    "pikofarm:catalyst_generator",
+    "pikofarm:recycler",
+    "pikofarm:sequencer",
+    "pikofarm:research_computer",
+    "pikofarm:dna_server",
+    "pikofarm:copper_machine_core",
+    "pikofarm:steel_machine_core",
+    "pikofarm:cosmic_machine_core",
+    "pikofarm:stellar_machine_core",
+    "pikofarm:containment_glass",
+    "pikofarm:fusion_chamber",
+    "pikofarm:piko_fabricator",
+    "pikofarm:universal_factory",
+    "pikofarm:universal_factory_casing",
+    "pikofarm:reactor_stabilizer",
+    "pikofarm:cooled_reactor_stabilizer",
+    "pikofarm:module_bay"
+  ]
+}

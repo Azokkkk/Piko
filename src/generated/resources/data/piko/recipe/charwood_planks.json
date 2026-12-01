@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "piko:charwood_log"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "piko:charwood_planks"
+  }
+}

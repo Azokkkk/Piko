@@ -1,0 +1,132 @@
+{
+  "type": "piko:stellaria",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "piko:stellar_meadows",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 0.0,
+            "erosion": 0.0,
+            "humidity": 0.0,
+            "offset": 0.0,
+            "temperature": 0.0,
+            "weirdness": 0.0
+          }
+        },
+        {
+          "biome": "piko:crystal_fields",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 0.0,
+            "erosion": 0.0,
+            "humidity": -0.25,
+            "offset": 0.0,
+            "temperature": 0.25,
+            "weirdness": 0.0
+          }
+        },
+        {
+          "biome": "piko:aurora_grove",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 0.0,
+            "erosion": 0.0,
+            "humidity": 0.25,
+            "offset": 0.0,
+            "temperature": -0.25,
+            "weirdness": 0.0
+          }
+        },
+        {
+          "biome": "piko:lunar_gardens",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 0.0,
+            "erosion": 0.0,
+            "humidity": -0.2,
+            "offset": 0.0,
+            "temperature": -0.25,
+            "weirdness": 0.0
+          }
+        },
+        {
+          "biome": "piko:nebula_woods",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 0.0,
+            "erosion": 0.0,
+            "humidity": 0.3,
+            "offset": 0.0,
+            "temperature": 0.0,
+            "weirdness": 0.0
+          }
+        },
+        {
+          "biome": "piko:sunfruit_orchards",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 0.0,
+            "erosion": 0.0,
+            "humidity": 0.05,
+            "offset": 0.0,
+            "temperature": 0.25,
+            "weirdness": 0.0
+          }
+        },
+        {
+          "biome": "piko:sky_reefs",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 0.0,
+            "erosion": 0.0,
+            "humidity": -0.3,
+            "offset": 0.0,
+            "temperature": 0.0,
+            "weirdness": 0.0
+          }
+        },
+        {
+          "biome": "piko:void_thicket",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 0.0,
+            "erosion": 0.0,
+            "humidity": 0.3,
+            "offset": 0.0,
+            "temperature": -0.3,
+            "weirdness": 0.0
+          }
+        },
+        {
+          "biome": "piko:starfrost_wastes",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 0.0,
+            "erosion": 0.0,
+            "humidity": -0.25,
+            "offset": 0.0,
+            "temperature": -0.35,
+            "weirdness": 0.0
+          }
+        },
+        {
+          "biome": "piko:ashen_heath",
+          "parameters": {
+            "continentalness": 0.0,
+            "depth": 0.0,
+            "erosion": 0.0,
+            "humidity": 0.3,
+            "offset": 0.0,
+            "temperature": 0.35,
+            "weirdness": 0.0
+          }
+        }
+      ]
+    },
+    "settings": "piko:stellaria"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "piko:melting",
+  "input": {
+    "tag": "c:dusts/stellarite"
+  },
+  "result": {
+    "amount": 144,
+    "id": "piko:molten_stellarite"
+  }
+}

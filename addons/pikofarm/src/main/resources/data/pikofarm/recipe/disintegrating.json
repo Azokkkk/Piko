@@ -1,0 +1,14 @@
+{
+  "type": "pikofarm:disintegrating",
+  "ingredients": [
+    {
+      "tag": "pikofarm:disintegrable",
+      "count": 8
+    }
+  ],
+  "result": {
+    "id": "pikofarm:raw_matter",
+    "count": 1
+  },
+  "time": 100
+}

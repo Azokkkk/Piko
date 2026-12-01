@@ -1,0 +1,138 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_core"
+      },
+      "when": {
+        "powered": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm"
+      },
+      "when": {
+        "north": "true",
+        "powered": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm",
+        "y": 90
+      },
+      "when": {
+        "east": "true",
+        "powered": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm",
+        "y": 180
+      },
+      "when": {
+        "powered": "false",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm",
+        "y": 270
+      },
+      "when": {
+        "powered": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm",
+        "x": 270
+      },
+      "when": {
+        "powered": "false",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm",
+        "x": 90
+      },
+      "when": {
+        "down": "true",
+        "powered": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_core_on"
+      },
+      "when": {
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm_on"
+      },
+      "when": {
+        "north": "true",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm_on",
+        "y": 90
+      },
+      "when": {
+        "east": "true",
+        "powered": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm_on",
+        "y": 180
+      },
+      "when": {
+        "powered": "true",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm_on",
+        "y": 270
+      },
+      "when": {
+        "powered": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm_on",
+        "x": 270
+      },
+      "when": {
+        "powered": "true",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "piko:block/cosmic_cable_arm_on",
+        "x": 90
+      },
+      "when": {
+        "down": "true",
+        "powered": "true"
+      }
+    }
+  ]
+}

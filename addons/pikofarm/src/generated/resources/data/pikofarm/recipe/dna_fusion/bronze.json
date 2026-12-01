@@ -1,0 +1,12 @@
+{
+  "type": "pikofarm:dna_fusion",
+  "inputs": [
+    {
+      "resource": "pikofarm:copper"
+    },
+    {
+      "resource": "pikofarm:tin"
+    }
+  ],
+  "result": "pikofarm:bronze"
+}
