@@ -1,9 +1,12 @@
 name: Release
 
-# Une etiquette v1.2.3 poussee sur GitHub compile les jars et cree un brouillon de version, a relire avant publication.
+# Une etiquette publie une version GitHub, avec ses jars et ses notes tirees de CHANGELOG.md :
+#   piko-v1.2.3      -> Piko 1.2.3 (le mod et le jar de son API), doit valoir mod_version de gradle.properties
+#   pikofarm-v1.2.3  -> PikoFarm 1.2.3, doit valoir mod_version de addons/pikofarm/gradle.properties
+# Exemple : git tag piko-v1.0.0 && git push origin piko-v1.0.0
 on:
   push:
-    tags: ['v*']
+    tags: ['piko-v*', 'pikofarm-v*']
 
 permissions:
   contents: write
@@ -18,12 +21,68 @@ jobs:
           java-version: '21'
           distribution: 'temurin'
       - uses: gradle/actions/setup-gradle@v4
-      - name: Compiler
+
+      - name: Lire l'etiquette
+        id: tag
+        run: |
+          tag="$GITHUB_REF_NAME"
+          case "$tag" in
+            pikofarm-v*) mod=pikofarm; name=PikoFarm; props=addons/pikofarm/gradle.properties; libs=addons/pikofarm/build/libs ;;
+            piko-v*)     mod=piko;     name=Piko;     props=gradle.properties;                  libs=build/libs ;;
+            *) echo "::error::etiquette inconnue : $tag"; exit 1 ;;
+          esac
+          version="${tag#"$mod"-v}"
+          declared=$(grep -E '^mod_version=' "$props" | cut -d= -f2 | tr -d '[:space:]')
+          if [ "$version" != "$declared" ]; then
+            echo "::error::l'etiquette $tag annonce $version, mais $props declare mod_version=$declared"
+            exit 1
+          fi
+          {
+            echo "mod=$mod"
+            echo "name=$name"
+            echo "version=$version"
+            echo "libs=$libs"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Compiler et lancer les tests JUnit
         run: ./gradlew build --no-daemon
-      - name: Brouillon de version GitHub
+
+      - name: Notes de version depuis CHANGELOG.md
+        env:
+          MOD: ${{ steps.tag.outputs.mod }}
+          VERSION: ${{ steps.tag.outputs.version }}
+        run: |
+          # Piko : la section « ## [x.y.z] » ; PikoFarm : la section « ### [x.y.z] » sous « ## PikoFarm »
+          if [ "$MOD" = piko ]; then
+            awk -v v="$VERSION" '
+              /^## / { if (inside) exit; if (index($0, "## [" v "]") == 1) { inside = 1; next } }
+              inside' CHANGELOG.md > notes.md
+          else
+            awk -v v="$VERSION" '
+              /^## PikoFarm/ { farm = 1; next }
+              farm && /^(## |### )/ { if (inside) exit; if (index($0, "### [" v "]") == 1) { inside = 1; next } }
+              inside' CHANGELOG.md > notes.md
+          fi
+          if ! grep -q '[^[:space:]]' notes.md; then
+            echo "::error::pas de section [$VERSION] pour $MOD dans CHANGELOG.md"
+            exit 1
+          fi
+          cat notes.md
+
+      - name: Publier la version GitHub
         env:
           GH_TOKEN: ${{ github.token }}
+          MOD: ${{ steps.tag.outputs.mod }}
+          NAME: ${{ steps.tag.outputs.name }}
+          VERSION: ${{ steps.tag.outputs.version }}
+          LIBS: ${{ steps.tag.outputs.libs }}
         run: |
-          gh release create "$GITHUB_REF_NAME" --draft --verify-tag \
-            --title "Piko ${GITHUB_REF_NAME#v}" --notes "Voir CHANGELOG.md." \
-            build/libs/*.jar addons/pikofarm/build/libs/*.jar
+          shopt -s nullglob
+          jars=("$LIBS/$MOD-$VERSION.jar" "$LIBS/$MOD-$VERSION-api.jar")
+          files=()
+          for jar in "${jars[@]}"; do [ -f "$jar" ] && files+=("$jar"); done
+          if [ ! -f "$LIBS/$MOD-$VERSION.jar" ]; then
+            echo "::error::jar introuvable : $LIBS/$MOD-$VERSION.jar"; ls -la "$LIBS"; exit 1
+          fi
+          gh release create "$GITHUB_REF_NAME" --verify-tag \
+            --title "$NAME $VERSION" --notes-file notes.md "${files[@]}"
